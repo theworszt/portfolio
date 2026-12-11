@@ -214,7 +214,7 @@ header.hero { position:relative; }
 @keyframes ghw { to { stroke-dashoffset:0; } }
 @keyframes ghn { to { opacity:1; transform:none; } }
 @media (prefers-reduced-motion: reduce) { .ghanim .w, .ghanim .n { animation:none; opacity:1; transform:none; stroke-dashoffset:0; } }
-@media (max-width: 980px) { .ghanim { display:none; } }
+@media (max-width: 980px) { .ghanim { position:static; display:block; width:100%; max-width:440px; margin:0 0 40px; } }
 @media print { .ghanim .w, .ghanim .n { animation:none; opacity:1; transform:none; stroke-dashoffset:0; } }
 </style>
 </head>
