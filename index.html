@@ -216,6 +216,10 @@ header.hero { position:relative; }
 @media (prefers-reduced-motion: reduce) { .ghanim .w, .ghanim .n { animation:none; opacity:1; transform:none; stroke-dashoffset:0; } }
 @media (max-width: 980px) { .ghanim { display:none; } }
 @media print { .ghanim .w, .ghanim .n { animation:none; opacity:1; transform:none; stroke-dashoffset:0; } }
+.list div.list-t { border-bottom:0; padding:0 0 6px; }
+.list div.list-t.gap { padding-top:34px; }
+.list .lt { font-size:10.5px; letter-spacing:.3em; text-transform:uppercase; color:var(--ink); font-weight:500; position:relative; z-index:0; padding:0 .4em 0 .5em; white-space:nowrap; }
+.list .lt::before { content:''; position:absolute; left:0; right:0; top:50%; bottom:0; background:var(--hl); z-index:-1; }
 </style>
 </head>
 <body>
@@ -732,12 +736,14 @@ header.hero { position:relative; }
       <p>Based in Portugal (UTC+0). EU citizen. Open to remote, hybrid or relocation, and to B2B contracts.</p>
     </div>
     <div class="list">
+      <div class="list-t"><span class="lt">Work</span></div>
       <div><span>Computational Designer, Packhunt</span><span>2024–25</span></div>
       <div><span>Architect, TI Lab Arquitectura, Pontevedra</span><span>2024</span></div>
       <div><span>PhD Researcher, University of Lisbon</span><span>2020–</span></div>
       <div><span>Founder, NAJ design</span><span>2021–</span></div>
       <div><span>Service Design Team Lead, IDH</span><span>2019–21</span></div>
       <div><span>Architect, RDV Architekci</span><span>2017–18</span></div>
+      <div class="list-t gap"><span class="lt">Grants, talks &amp; awards</span></div>
       <div><span>MIT Portugal Innovation Workshop</span><span>2026</span></div>
       <div><span>eCAADe PhD Grant</span><span>2024</span></div>
       <div><span>L'Oréal Brandstorm, Poland &amp; Baltics winner</span><span>2018</span></div>
