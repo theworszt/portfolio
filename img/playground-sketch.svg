@@ -64,7 +64,7 @@
     <path d="M500 230 C600 210 700 220 790 260" stroke-width=".8" opacity=".5"/>
     <path d="M600 140 h110 v70 h-110 z M620 160 h14 v16 h-14 z M650 160 h14 v16 h-14 z M680 160 h14 v16 h-14 z" stroke-width=".9" opacity=".55"/>
   </g>
-  <rect x="40" y="842" width="190" height="10" fill="#f2d531"/>
+  <rect x="40" y="842" width="214" height="10" fill="#f2d531"/>
   <text x="44" y="850" font-size="12" letter-spacing="2.4" font-weight="500" fill="#1a1a1a">PLANETARY PLAYGROUND</text>
   <text x="44" y="872" font-size="12" fill="#6b6b6b">Miechów · central tower, spiral slide, rubber surfacing rings</text>
 </svg>
