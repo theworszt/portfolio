@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" font-family="Inter, sans-serif">
+  <defs>
+    <filter id="pen" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/>
+      <feDisplacementMap in="SourceGraphic" scale="3.2"/>
+    </filter>
+  </defs>
+  <rect width="800" height="900" fill="#fbfaf6"/>
+  <g filter="url(#pen)" fill="none" stroke="#2a2a2a" stroke-linecap="round" stroke-linejoin="round">
+    <!-- ground rings -->
+    <ellipse cx="400" cy="640" rx="360" ry="190" stroke-width="1.6"/>
+    <ellipse cx="400" cy="640" rx="352" ry="184" stroke-width="0.8" opacity=".5"/>
+    <ellipse cx="410" cy="625" rx="250" ry="125" stroke-width="1.4"/>
+    <ellipse cx="400" cy="620" rx="135" ry="62" stroke-width="1.2"/>
+    <!-- sand hatch inside inner ring -->
+    <g stroke-width=".6" opacity=".45">
+      <path d="M300 610 l14 -10 M320 630 l14 -10 M345 645 l14 -10 M370 655 l14 -10 M440 655 l14 -10 M465 645 l14 -10 M490 630 l14 -10 M480 600 l14 -10 M310 590 l14 -10"/>
+    </g>
+    <!-- tower legs -->
+    <path d="M352 612 L366 300" stroke-width="3"/>
+    <path d="M448 612 L434 300" stroke-width="3"/>
+    <path d="M384 628 L388 300" stroke-width="2.4"/>
+    <path d="M416 628 L412 300" stroke-width="2.4"/>
+    <!-- platforms / cage rings -->
+    <ellipse cx="400" cy="300" rx="36" ry="9" stroke-width="2"/>
+    <ellipse cx="400" cy="380" rx="41" ry="10" stroke-width="1.6"/>
+    <ellipse cx="400" cy="460" rx="45" ry="11" stroke-width="1.6"/>
+    <ellipse cx="400" cy="540" rx="49" ry="12" stroke-width="1.6"/>
+    <!-- climbing net hint -->
+    <g stroke-width=".7" opacity=".6">
+      <path d="M366 320 L434 370 M434 320 L366 370 M362 400 L438 450 M438 400 L362 450 M358 480 L442 530 M442 480 L358 530"/>
+    </g>
+    <!-- conical spire -->
+    <path d="M364 300 L400 70 L436 300" stroke-width="1.8"/>
+    <path d="M382 300 L400 70 L418 300" stroke-width=".8" opacity=".6"/>
+    <path d="M374 240 Q400 246 426 240 M380 180 Q400 185 420 180 M388 125 Q400 128 412 125" stroke-width=".8" opacity=".7"/>
+    <path d="M400 70 L400 52" stroke-width="1.4"/>
+    <!-- tube / spiral slide from top platform -->
+    <path d="M432 300 C520 330 560 380 520 430 C490 470 440 470 470 520 C500 570 600 590 660 600" stroke-width="2.2"/>
+    <path d="M440 312 C516 340 548 384 512 426 C482 462 430 470 458 524 C486 576 594 602 656 612" stroke-width="1.2" opacity=".7"/>
+    <!-- straight slide -->
+    <path d="M440 460 L560 560 L610 566" stroke-width="2"/>
+    <path d="M446 472 L556 572 L606 578" stroke-width="1.1" opacity=".7"/>
+    <!-- mushroom shelters right -->
+    <path d="M610 470 q40 -36 80 0 z" stroke-width="1.6"/>
+    <path d="M650 470 L650 520" stroke-width="1.6"/>
+    <path d="M672 520 q30 -28 60 0 z" stroke-width="1.4"/>
+    <path d="M702 520 L702 560" stroke-width="1.4"/>
+    <!-- spring rider / small play element front -->
+    <rect x="470" y="745" width="34" height="46" rx="4" stroke-width="1.5"/>
+    <path d="M504 760 C540 752 580 752 620 760" stroke-width="2"/>
+    <path d="M512 760 l0 8 M532 757 l0 8 M552 756 l0 8 M572 756 l0 8 M592 757 l0 8" stroke-width="1"/>
+    <!-- blobs left (rubber mounds) -->
+    <path d="M60 640 C40 600 90 580 120 600 C160 620 150 670 110 676 C80 680 70 660 60 640 Z" stroke-width="1.4"/>
+    <path d="M150 560 C140 530 190 520 210 540 C232 562 212 590 186 588 C164 586 156 576 150 560 Z" stroke-width="1.3"/>
+    <!-- planters with trees -->
+    <rect x="190" y="660" width="46" height="34" stroke-width="1.2"/>
+    <path d="M213 660 L213 470" stroke-width="1.4"/>
+    <path d="M213 520 l-40 -60 M213 500 l36 -70 M213 560 l-30 -30" stroke-width="1"/>
+    <rect x="600" y="430" width="34" height="26" stroke-width="1"/>
+    <path d="M617 430 L617 300 M617 360 l30 -50 M617 340 l-26 -44" stroke-width="1"/>
+    <!-- path edges / background -->
+    <path d="M10 360 C200 300 300 250 420 240" stroke-width=".8" opacity=".5"/>
+    <path d="M500 230 C600 210 700 220 790 260" stroke-width=".8" opacity=".5"/>
+    <path d="M600 140 h110 v70 h-110 z M620 160 h14 v16 h-14 z M650 160 h14 v16 h-14 z M680 160 h14 v16 h-14 z" stroke-width=".9" opacity=".55"/>
+  </g>
+  <rect x="40" y="842" width="190" height="10" fill="#f2d531"/>
+  <text x="44" y="850" font-size="12" letter-spacing="2.4" font-weight="500" fill="#1a1a1a">PLANETARY PLAYGROUND</text>
+  <text x="44" y="872" font-size="12" fill="#6b6b6b">Miechów · central tower, spiral slide, rubber surfacing rings</text>
+</svg>
