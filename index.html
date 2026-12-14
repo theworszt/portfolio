@@ -67,6 +67,7 @@ section { padding:72px 0; border-top:.5px solid var(--line); }
 .ci-links { display:flex; flex-wrap:wrap; gap:8px 28px; }
 .ci-links a { font-size:12px; font-weight:500; letter-spacing:.18em; text-transform:uppercase; color:var(--ink); text-decoration:none; padding-bottom:3px; border-bottom:2px solid var(--hl); }
 .ci-links a:hover { border-bottom-width:4px; }
+@media (max-width:800px){ .ma-top, #ma > div:first-child { grid-template-columns:1fr !important; } }
 @media (max-width:800px){ .ix-intro, .cat-intro { grid-template-columns:1fr; gap:20px; } .ci-icon, .ix-icon { max-width:200px; } }
 .ix-head { display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; border-bottom:1.5px solid var(--ink); padding-bottom:10px; margin-bottom:20px; }
 .ix-n { font-size:18px; color:var(--mute); font-weight:300; }
@@ -760,8 +761,23 @@ header.hero { position:relative; }
       <div><span><a href="https://www.whitemad.pl/rewitalizacja-wytworni-alkoholu-w-poznaniu-ceglany-budynek-wyglada-jak-nowy/">Manufaktura Stare Miasto, Poznań</a> · construction details, plan changes, interiors</span><span>Kostka &amp; Kurka</span></div>
       <div><span><a href="https://www.propertydesign.pl/design/185/biurowy_kupiec_poznanski_w_nowej_odslonie_to_projekt_kostka_kurka,22889.html">Kupiec Poznański office renovation</a> · survey, interior design</span><span>Kostka &amp; Kurka</span></div>
       <div><span>Concept design, development and visualisation, 7+ projects in Toruń</span><span>RDV Architekci, 2017–18</span></div>
+      <div><span><a href="#ma">To aim and to find yourself, Porreiras, Portugal</a> · MA diploma: pilgrims' centre and village revitalisation</span><span>University of the Arts Poznań, 2019</span></div>
       <div><span><a href="https://powsinogi.eu/miechow-i-planetarny-plac-zabaw-w-parku-miejskim/">Planetary playground, Miechów</a> · one of the largest playgrounds in Poland: production design, CNC and metal fabrication drawings, safety standards; concepts for toddler slides and educational panels</span><span>Sun+, 2020–21</span></div>
     </div>
+  </div>
+  <div class="ma" id="ma" style="margin-top:48px">
+    <div style="display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:end;margin-bottom:24px">
+      <div><div class="k" style="font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);margin-bottom:8px">To aim and to find yourself · MA diploma project</div><p style="margin:0">A centre for pilgrims and a step-by-step revitalisation plan for Porreiras, a stone village near the Camino de Santiago in northern Portugal. The project reuses ruined stone houses and field walls for small community buildings (a pilgrims' centre, an albergue, ceramic and woodworking workshops, a village culture centre and a playground), keeping the vernacular forms and local materials. The plan can be built in stages as the village needs it.</p></div>
+      <div class="facts"><div><span class="k">School</span>University of the Arts Poznań, Poland; fieldwork with ESG Gallaecia, Portugal</div><div><span class="k">Year</span>2019</div><div><span class="k">Recognition</span>Finalist, Zbyszek Zawistowski best diploma of Poland 2020; nominee, BDA-SARP award</div><div><span class="k">My part</span>Survey, concept, site plan, building plans and sections, renders</div></div>
+    </div>
+    <div style="display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1fr);gap:16px;margin-bottom:16px" class="ma-top">
+      <div><div class="media" style="aspect-ratio:1133/1380"><img src="img/ma-render.jpg" alt="Render of a small stone and timber espigueiro converted into a micro living unit on a hillside, with a pilgrim sitting in front"></div><div class="cap">Espigueiro (granary) reused as a micro living unit.</div></div>
+      <div><div class="media contain" style="background:#fff;aspect-ratio:1/1"><img style="width:100%;height:100%;object-fit:contain" src="img/ma-site.jpg" alt="Project site plan at 1:500 over an aerial photo: existing houses in white, planned buildings in orange, stone paving, field walls and a legend of eight buildings, with a strip of site survey photos below"></div><div class="cap">Site plan, 1:500, with the photo survey of the village.</div></div>
+    </div>
+    <div class="media contain" style="background:#fff;aspect-ratio:1800/1184;margin-bottom:8px"><img style="width:100%;height:100%;object-fit:contain" src="img/ma-collage.jpg" alt="Collage: interior render of a timber workshop with a stair, aerial photo of the village, sketches, survey photos among the ruined granite walls, and a diagram of community, locality and tradition"></div>
+    <div class="cap" style="margin-bottom:16px">Interior of the culture centre, fieldwork in Porreiras and the three ideas behind the plan: community, locality, tradition.</div>
+    <div class="media contain" style="background:#fff;aspect-ratio:2000/1286;margin-bottom:8px"><img style="width:100%;height:100%;object-fit:contain" src="img/ma-plans.jpg" alt="Floor plans at 1:300 of the ceramic workshop, warehouse, albergue, pilgrims' centre, wood and eucalyptus workshop and village culture centre, details of the espigueiro and warehouse, and a 1:400 section through the village"></div>
+    <div class="cap">Floor plans (1:300), details and a section through the village (1:400).</div>
   </div>
   <div class="playground" id="playground" style="margin-top:48px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:end">
     <div><div class="media contain" style="background:#fbf9f4;aspect-ratio:864/1130;max-width:560px"><img style="width:100%;height:100%;object-fit:contain" src="img/playground-sketch.jpg" alt="Concept illustration of the Planetary playground in Miechów: a central climbing tower with a conical spire, a spiral slide and a straight slide, on rings of rubber surfacing"></div>
