@@ -201,6 +201,11 @@ footer .meta { margin-top:22px; font-size:12px; letter-spacing:.18em; text-trans
 .lockmsg { font-size:11.5px; color:#6b6b6b; margin-top:10px; letter-spacing:.04em; }
 .lockbox.open .lockform { display:none; }
 .lockbox.open img.cf-locked { padding:14px; object-fit:contain; }
+.pl-slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s ease;}
+.pl-slides img.on{opacity:1;}
+.pl-dots{position:absolute;left:12px;bottom:10px;display:flex;gap:6px;z-index:2;}
+.pl-dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.55);box-shadow:0 0 2px rgba(0,0,0,.4);}
+.pl-dots i.on{background:#fff;}
 .lockbox.pl img { width:100%; height:100%; object-fit:contain; background:#fff; }
 @media print { .lockform { display:none; } }
 .cf-tlock { filter:blur(4px); user-select:none; background:rgba(143,147,150,.18); }
@@ -797,8 +802,8 @@ header.hero { position:relative; }
       <div>
         <div class="k" style="font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);margin-bottom:8px">Port Łódź Junior · indoor play area</div>
         <p style="margin:0 0 20px">An underwater-themed play area for children aged 3 to 10 in the Port Łódź shopping centre: a two-storey octopus, four-metre crabs, a whale at the entrance, a pirate ship and a ball pool. At Sun+ I prepared the fabrication drawings and documentation.</p>
-        <div class="media" style="aspect-ratio:1313/736;margin-bottom:8px"><img src="img/portlodz-render.jpg" alt="Rendering of the underwater play area: an orange octopus with two tube slides over a wooden submarine, jellyfish lamps, crabs, a whale and seaweed panels" loading="lazy"></div>
-        <div class="cap" style="margin-bottom:20px">Rendering of the play area.</div>
+        <div class="media pl-slides" style="aspect-ratio:1313/736;margin-bottom:8px;position:relative"><img class="on" src="img/portlodz-render.jpg" alt="Rendering of the underwater play area: an orange octopus with two tube slides over a wooden submarine, jellyfish lamps, crabs, a whale and seaweed panels" loading="lazy"><img src="img/portlodz-render-2.jpg" alt="Two orange crab domes, one with a climbing net and one over a blue ball pool, next to the whale tunnel" loading="lazy"><img src="img/portlodz-render-3.jpg" alt="The whale entrance with an open mouth and a striped lighthouse with a slide in the toddler zone" loading="lazy"><div class="pl-dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div></div>
+        <div class="cap" style="margin-bottom:20px">Renderings of the play area. Hover to slow down.</div>
         <div class="media" style="aspect-ratio:16/9;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/4rrKi9n3x1o" title="Port Łódź Junior play area (video)" style="width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
         <div class="cap">Video: Port Łódź. <a href="https://www.youtube.com/watch?v=4rrKi9n3x1o">Watch on YouTube</a>.</div>
         <div class="media contain lockbox pl" style="background:#fff;aspect-ratio:1600/864;margin-top:24px"><img class="pl-locked" src="img/portlodz-drawings-blur.jpg" alt="Fabrication drawing sheet for the octopus slide structure: isometric view, top view, plan, front and side views at 1:100 (details password protected)">
@@ -946,6 +951,13 @@ document.getElementById('plVideoForm').classList.add('done');vid.play().catch(fu
 async function plUnlock(e,f){e.preventDefault();var m=f.querySelector('.lockmsg'),pw=f.querySelector('input').value;m.textContent='Checking…';
 try{await plOpen(pw);m.textContent='';var cf=document.querySelector('#cfLock form');if(cf&&!document.getElementById('cfLock').classList.contains('open')){cf.querySelector('input').value=pw;cfUnlock({preventDefault:function(){}},cf);}}
 catch(err){if(!plDone)m.textContent='Wrong password. Ask me for access.';}}
+</script>
+<script>
+(function(){var b=document.querySelector('.pl-slides');if(!b)return;var im=b.querySelectorAll('img'),d=b.querySelectorAll('.pl-dots i'),k=0,slow=false,t;
+function step(){im[k].classList.remove('on');d[k].classList.remove('on');k=(k+1)%im.length;im[k].classList.add('on');d[k].classList.add('on');t=setTimeout(step,slow?4500:1600);}
+t=setTimeout(step,1600);
+b.addEventListener('mouseenter',function(){slow=true;clearTimeout(t);t=setTimeout(step,4500);});
+b.addEventListener('mouseleave',function(){slow=false;clearTimeout(t);t=setTimeout(step,1600);});})();
 </script>
 </body>
 </html>
