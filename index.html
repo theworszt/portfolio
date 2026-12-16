@@ -148,14 +148,15 @@ section { padding:72px 0; border-top:.5px solid var(--line); }
 .rule { border-left:3px solid var(--hl); padding:4px 0 4px 20px; max-width:760px; }
 .rule p { margin:6px 0 0; font-size:15.5px; }
 /* project */
-.mgrid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; aspect-ratio:1056/1303; }
-.mgrid .col { display:flex; flex-direction:column; gap:16px; min-height:0; }
-.mgrid figure { margin:0; flex-basis:0; min-height:0; overflow:hidden; }
+.mgrid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; align-items:stretch; }
+.mgrid .col { display:flex; flex-direction:column; gap:16px; }
+.mgrid figure { margin:0; flex:1 1 auto; position:relative; overflow:hidden; }
+.mgrid figure img { position:absolute; inset:0; }
 .mgrid img, .jrow img { display:block; width:100%; height:100%; object-fit:cover; }
 .jrow { display:flex; gap:16px; margin-top:16px; align-items:flex-start; }
 .jrow figure { margin:0; flex-basis:0; }
 .jrow img { height:auto; }
-@media (max-width:800px){ .mgrid { aspect-ratio:auto; grid-template-columns:repeat(2,minmax(0,1fr)); } .mgrid .col { display:contents; } .mgrid figure { flex:none !important; } .mgrid img { height:auto; } }
+@media (max-width:800px){ .mgrid { grid-template-columns:repeat(2,minmax(0,1fr)); } .mgrid .col { display:contents; } }
 @media (max-width:560px){ .mgrid { grid-template-columns:1fr; } .jrow { flex-direction:column; } }
 .mgrid img, .jrow img { cursor:zoom-in; }
 .lbx { position:fixed; inset:0; z-index:1000; background:rgba(20,20,20,.92); display:none; align-items:center; justify-content:center; }
@@ -832,27 +833,27 @@ header.hero { position:relative; }
   <div class="body" style="grid-template-columns:1fr;margin-bottom:28px"><div><p>Playground equipment designed at Sun+ and built for sites: toddler play houses with slides and game panels, a play ship, slide towers, swings and spring riders, in one shared palette of timber posts and coloured panels.</p></div></div>
   <div class="mgrid">
     <div class="col">
-      <figure style="flex-grow:0.857"><img src="img/sunplus-eq-01.jpg" alt="Toddler play house with a red roof, a short slide and steps, with an abacus panel behind" loading="lazy"></figure>
-      <figure style="flex-grow:1.000"><img src="img/sunplus-eq-05.jpg" alt="Spring rider in the shape of a disc with an engraved sleeping fox" loading="lazy"></figure>
-      <figure style="flex-grow:1.083"><img src="img/sunplus-eq-11.jpg" alt="Play house with a shop counter and a tic-tac-toe panel" loading="lazy"></figure>
-      <figure style="flex-grow:0.750"><img src="img/sunplus-eq-06.jpg" alt="Swing set with a blue nest swing, a flat seat and a toddler seat" loading="lazy"></figure>
+      <figure style="aspect-ratio:1400/1200"><img src="img/sunplus-eq-01.jpg" alt="Toddler play house with a red roof, a short slide and steps, with an abacus panel behind"></figure>
+      <figure style="aspect-ratio:640/640"><img src="img/sunplus-eq-05.jpg" alt="Spring rider in the shape of a disc with an engraved sleeping fox"></figure>
+      <figure style="aspect-ratio:1200/1300"><img src="img/sunplus-eq-11.jpg" alt="Play house with a shop counter and a tic-tac-toe panel"></figure>
+      <figure style="aspect-ratio:1400/1050"><img src="img/sunplus-eq-06.jpg" alt="Swing set with a blue nest swing, a flat seat and a toddler seat"></figure>
     </div>
     <div class="col">
-      <figure style="flex-grow:1.333"><img src="img/sunplus-eq-02.jpg" alt="Wooden play ship with two masts, a porthole and a climbing net" loading="lazy"></figure>
-      <figure style="flex-grow:1.076"><img src="img/sunplus-eq-10.jpg" alt="Play tower with two platforms, a slide and climbing panels" loading="lazy"></figure>
-      <figure style="flex-grow:1.333"><img src="img/sunplus-eq-03.jpg" alt="Small play house with a tic-tac-toe panel of rotating X and O tiles" loading="lazy"></figure>
+      <figure style="aspect-ratio:1050/1400"><img src="img/sunplus-eq-02.jpg" alt="Wooden play ship with two masts, a porthole and a climbing net"></figure>
+      <figure style="aspect-ratio:660/710"><img src="img/sunplus-eq-10.jpg" alt="Play tower with two platforms, a slide and climbing panels"></figure>
+      <figure style="aspect-ratio:1050/1400"><img src="img/sunplus-eq-03.jpg" alt="Small play house with a tic-tac-toe panel of rotating X and O tiles"></figure>
     </div>
     <div class="col">
-      <figure style="flex-grow:1.416"><img src="img/sunplus-eq-04.jpg" alt="Slide tower with a blue post topped by a bird cut-out" loading="lazy"></figure>
-      <figure style="flex-grow:0.750"><img src="img/sunplus-eq-09.jpg" alt="Toddler play combination with two houses, a bridge, an abacus and stepping posts" loading="lazy"></figure>
-      <figure style="flex-grow:0.750"><img src="img/sunplus-eq-08.jpg" alt="Freestanding stainless-steel slide with a ladder, among hammocks" loading="lazy"></figure>
-      <figure style="flex-grow:0.750"><img src="img/sunplus-eq-07.jpg" alt="Play ship seen from the side, with a climbing net up to the deck" loading="lazy"></figure>
+      <figure style="aspect-ratio:989/1400"><img src="img/sunplus-eq-04.jpg" alt="Slide tower with a blue post topped by a bird cut-out"></figure>
+      <figure style="aspect-ratio:1400/1050"><img src="img/sunplus-eq-09.jpg" alt="Toddler play combination with two houses, a bridge, an abacus and stepping posts"></figure>
+      <figure style="aspect-ratio:1152/864"><img src="img/sunplus-eq-08.jpg" alt="Freestanding stainless-steel slide with a ladder, among hammocks"></figure>
+      <figure style="aspect-ratio:1400/1050"><img src="img/sunplus-eq-07.jpg" alt="Play ship seen from the side, with a climbing net up to the deck"></figure>
     </div>
   </div>
   <div class="jrow">
-    <figure style="flex-grow:1.333"><img src="img/sunplus-viz-1.jpg" alt="The play house module with an abacus panel in a housing estate playground" loading="lazy"></figure>
-    <figure style="flex-grow:0.750"><img src="img/sunplus-viz-2.jpg" alt="The open play house module on a woodchip playground among pine trees" loading="lazy"></figure>
-    <figure style="flex-grow:1.333"><img src="img/sunplus-viz-3.jpg" alt="The play house module with a counter and abacus in a kindergarten garden" loading="lazy"></figure>
+    <figure style="flex-grow:1.333"><img src="img/sunplus-viz-1.jpg" alt="The play house module with an abacus panel in a housing estate playground"></figure>
+    <figure style="flex-grow:0.750"><img src="img/sunplus-viz-2.jpg" alt="The open play house module on a woodchip playground among pine trees"></figure>
+    <figure style="flex-grow:1.333"><img src="img/sunplus-viz-3.jpg" alt="The play house module with a counter and abacus in a kindergarten garden"></figure>
   </div>
   <div class="cap">Photos of the play house module in other settings: a housing estate, a forest playground and a kindergarten. Photos by M. Staszak.</div>
 </section>
