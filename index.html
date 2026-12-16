@@ -148,6 +148,11 @@ section { padding:72px 0; border-top:.5px solid var(--line); }
 .rule { border-left:3px solid var(--hl); padding:4px 0 4px 20px; max-width:760px; }
 .rule p { margin:6px 0 0; font-size:15.5px; }
 /* project */
+.masonry { column-count:3; column-gap:16px; }
+.masonry figure { break-inside:avoid; margin:0 0 16px; }
+.masonry img { display:block; width:100%; height:auto; }
+@media (max-width:800px){ .masonry { column-count:2; } }
+@media (max-width:480px){ .masonry { column-count:1; } }
 .proj .head { display:grid; grid-template-columns:1fr 300px; gap:56px; align-items:end; margin-bottom:36px; }
 .proj .n { font-size:12px; letter-spacing:.3em; color:var(--mute); }
 .proj h3 { font-weight:300; font-size:clamp(26px,3.4vw,40px); letter-spacing:.02em; line-height:1.15; color:var(--ink); margin:8px 0 0; }
@@ -332,6 +337,7 @@ header.hero { position:relative; }
     <a data-cat="4" class="card" href="#p7"><div class="thumb media"><img src="img/masuria-board.jpg" alt="Close-up of Masuria recycled board"></div><div class="num">10</div><div class="t">Masuria</div><div class="s">Recycled bench · Milan, Doha</div></a>
     <a data-cat="4" class="card" href="#p8"><div class="thumb media"><img src="img/portlodz-render.jpg" alt="Rendering of the Port Łódź Junior underwater play area"></div><div class="num">11</div><div class="t">Port Łódź Junior</div><div class="s">Indoor play area · Sun+ 2019–20</div></a>
     <a data-cat="4" class="card" href="#p9"><div class="thumb media"><img src="img/miechow-1.jpg" alt="Rocket climber and tower at the Planetary playground in Miechów"></div><div class="num">12</div><div class="t">Planetary playground</div><div class="s">Miechów · Sun+ 2019–21</div></a>
+    <a data-cat="4" class="card" href="#p10"><div class="thumb media"><img src="img/sunplus-eq-01.jpg" alt="Toddler play house with a slide"></div><div class="num">13</div><div class="t">Custom play equipment</div><div class="s">Sun+ 2019–21</div></a>
     <a data-cat="4" hidden class="card more" href="#arch"><div class="thumb more-box"><span>See the list &#8594;</span></div><div class="num">—</div><div class="t">Architecture practice</div><div class="s">Housing &amp; commercial · Pontevedra, Toruń, Poznań</div></a>
   </div>
 </section>
@@ -713,7 +719,7 @@ header.hero { position:relative; }
     <div class="ci-title" role="heading" aria-level="2"><span class="hl">Design &amp; fabrication</span></div>
     <p>Physical objects from concept to production, and the architecture practice where it started.</p>
     <div class="ci-tools">Recycled materials · LED · prototyping · play equipment · architecture</div>
-    <div class="ci-links"><a href="#p6">Trophies from waste</a><a href="#p7">Masuria</a><a href="#p8">Port Łódź Junior</a><a href="#p9">Planetary playground</a><a href="#arch">Architecture practice</a></div>
+    <div class="ci-links"><a href="#p6">Trophies from waste</a><a href="#p7">Masuria</a><a href="#p8">Port Łódź Junior</a><a href="#p9">Planetary playground</a><a href="#p10">Custom play equipment</a><a href="#arch">Architecture practice</a></div>
   </div>
 </section>
 <!-- ============ 06 ============ -->
@@ -803,7 +809,32 @@ header.hero { position:relative; }
       <div class="cap" style="grid-column:1/-1">Photos: <a href="https://powsinogi.eu/miechow-i-planetarny-plac-zabaw-w-parku-miejskim/">Powsinogi</a>, published with permission.</div>
     </div>
 </section>
-<!-- Custom play equipment (Sun+): Marta will add this project here as 13. -->
+<section class="proj" id="p10">
+  <div class="head">
+    <div><div class="n">13</div><h3>Custom play equipment</h3></div>
+    <div class="facts"><div><span class="k">Company</span>Sun+, Poland</div><div><span class="k">Years</span>2019–21</div><div><span class="k">My part</span>Design of custom play equipment</div><div><span class="k">Team</span>Marta Orszt, Marta Staszak, Weronika Piechowiak</div></div>
+  </div>
+  <div class="body" style="grid-template-columns:1fr;margin-bottom:28px"><div><p>Playground equipment designed at Sun+ and built for real sites: toddler play houses with slides and game panels, a play ship, slide towers, swings and spring riders, in one shared palette of timber posts and coloured panels.</p></div></div>
+  <div class="masonry">
+    <figure><img src="img/sunplus-eq-01.jpg" alt="Toddler play house with a red roof, a short slide and steps, with an abacus panel behind" loading="lazy"></figure>
+    <figure><img src="img/sunplus-eq-03.jpg" alt="Small play house with a tic-tac-toe panel of rotating X and O tiles" loading="lazy"></figure>
+    <figure><img src="img/sunplus-eq-06.jpg" alt="Swing set with a blue nest swing, a flat seat and a toddler seat" loading="lazy"></figure>
+    <figure><img src="img/sunplus-eq-02.jpg" alt="Wooden play ship with two masts, a porthole and a climbing net" loading="lazy"></figure>
+    <figure><img src="img/sunplus-eq-05.jpg" alt="Spring rider in the shape of a disc with an engraved sleeping fox" loading="lazy"></figure>
+    <figure><img src="img/sunplus-eq-09.jpg" alt="Toddler play combination with two houses, a bridge, an abacus and stepping posts" loading="lazy"></figure>
+    <figure><img src="img/sunplus-eq-04.jpg" alt="Slide tower with a blue post topped by a bird cut-out" loading="lazy"></figure>
+    <figure><img src="img/sunplus-eq-07.jpg" alt="Play ship seen from the side, with a climbing net up to the deck" loading="lazy"></figure>
+    <figure><img src="img/sunplus-eq-11.jpg" alt="Play house with a shop counter and a tic-tac-toe panel" loading="lazy"></figure>
+    <figure><img src="img/sunplus-eq-08.jpg" alt="Freestanding stainless-steel slide with a ladder, among hammocks" loading="lazy"></figure>
+    <figure><img src="img/sunplus-eq-10.jpg" alt="Play tower with two platforms, a slide and climbing panels" loading="lazy"></figure>
+  </div>
+  <div class="masonry" style="margin-top:24px">
+    <figure><img src="img/sunplus-viz-1.jpg" alt="Visualisation of the play house module with an abacus panel in a housing estate playground" loading="lazy"></figure>
+    <figure><img src="img/sunplus-viz-2.jpg" alt="Visualisation of the open play house module on a woodchip playground among pine trees" loading="lazy"></figure>
+    <figure><img src="img/sunplus-viz-3.jpg" alt="Visualisation of the play house module with a counter and abacus in a kindergarten garden" loading="lazy"></figure>
+  </div>
+  <div class="cap">Visualisations of the play house module in other settings: a housing estate, a forest playground and a kindergarten.</div>
+</section>
 
 <section id="arch">
   <h2>Architecture practice</h2>
