@@ -165,6 +165,9 @@ section { padding:72px 0; border-top:.5px solid var(--line); }
 .lbx button:hover { opacity:1; }
 .lbx .lx { top:10px; right:14px; } .lbx .lp { left:10px; top:50%; transform:translateY(-50%); } .lbx .ln { right:10px; top:50%; transform:translateY(-50%); }
 .lbx .lc { position:absolute; bottom:16px; left:0; right:0; text-align:center; color:#ddd; font-size:12px; letter-spacing:.15em; }
+.yt-play { position:absolute; left:50%; top:50%; width:76px; height:76px; margin:-38px 0 0 -38px; border-radius:50%; background:rgba(0,0,0,.6); }
+.yt-play::after { content:""; position:absolute; left:31px; top:24px; border-style:solid; border-width:14px 0 14px 22px; border-color:transparent transparent transparent #fff; }
+.yt:hover .yt-play { background:#c00; }
 .proj .head { display:grid; grid-template-columns:1fr 300px; gap:56px; align-items:end; margin-bottom:36px; }
 .proj .n { font-size:12px; letter-spacing:.3em; color:var(--mute); }
 .proj h3 { font-weight:300; font-size:clamp(26px,3.4vw,40px); letter-spacing:.02em; line-height:1.15; color:var(--ink); margin:8px 0 0; }
@@ -789,7 +792,7 @@ header.hero { position:relative; }
         <div class="cap" style="margin-bottom:20px">Renderings of the play area. Hover to slow down.</div>
         <div class="media pl-slides pl-signs" data-fast="1100" data-slow="3500" style="aspect-ratio:800/595;background:none;position:relative;max-width:640px;margin:0 auto 8px"><img class="on" src="img/portlodz-sign-1.webp" alt="Wayfinding sculpture with three seahorses, wave panels, a Port Łódź Junior sign and a red arrow pointing left" loading="lazy"><img src="img/portlodz-sign-2.webp" alt="The same base with three anglerfish with orange lures, arrow pointing left" loading="lazy"><img src="img/portlodz-sign-3.webp" alt="Close view of an anglerfish sculpture with the sign and a red arrow pointing right" loading="lazy"><img src="img/portlodz-sign-4.webp" alt="Seahorse version seen from the other side, arrow pointing right" loading="lazy"><div class="pl-dots"><i class="on"></i><i></i><i></i><i></i></div></div>
         <div class="cap" style="margin-bottom:20px">Freestanding wayfinding sculptures for the shopping centre, pointing visitors to the play area.</div>
-        <div class="media" style="aspect-ratio:16/9;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/4rrKi9n3x1o" title="Port Łódź Junior play area (video)" style="width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+        <a class="media yt" id="plYt" href="https://www.youtube.com/watch?v=4rrKi9n3x1o" target="_blank" rel="noopener" style="display:block;aspect-ratio:16/9;background:#000;position:relative"><img src="img/portlodz-render.jpg" alt="Port Łódź Junior play area, play the video" style="width:100%;height:100%;object-fit:cover;opacity:.75"><span class="yt-play" aria-hidden="true"></span></a>
         <div class="cap">Video: Port Łódź. <a href="https://www.youtube.com/watch?v=4rrKi9n3x1o">Watch on YouTube</a>.</div>
         <div class="media contain lockbox pl pl-slides" data-fast="3500" data-slow="9000" style="background:#fff;aspect-ratio:1.5;margin-top:24px;position:relative"><img class="pl-locked on" src="img/portlodz-drawings-blur.jpg" alt="Fabrication drawing sheet for the octopus slide structure: isometric view, top view, plan, front and side views at 1:100 (details password protected)"><img class="pl-locked3" src="img/portlodz-reef-blur.jpg" alt="Fabrication drawing sheet for the coral reef: isometric view, top view, wall panel and puzzle elements in front and side views, colour scheme (details password protected)"><div class="pl-dots"><i class="on"></i><i></i></div>
           <form class="lockform" onsubmit="plUnlock(event,this)"><div class="lockk">Fabrication drawings · protected</div><div class="lockrow"><input type="password" placeholder="Password" autocomplete="off" aria-label="Password"><button type="submit">Unlock</button></div><div class="lockmsg">Ask me for the password.</div></form></div>
@@ -1038,6 +1041,10 @@ document.addEventListener('click',function(e){var t=e.target;if(t.tagName==='IMG
 box.addEventListener('click',function(e){if(e.target.classList.contains('lp')){show(i-1);}else if(e.target.classList.contains('ln')){show(i+1);}else if(e.target!==bi){close();}});
 document.addEventListener('keydown',function(e){if(!box.classList.contains('on'))return;if(e.key==='Escape')close();else if(e.key==='ArrowLeft')show(i-1);else if(e.key==='ArrowRight')show(i+1);});
 })();
+</script>
+<script>
+(function(){var a=document.getElementById('plYt');if(!a)return;if(!/github\.io$/.test(location.hostname))return;
+a.addEventListener('click',function(e){e.preventDefault();var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/4rrKi9n3x1o?autoplay=1';f.title='Port Łódź Junior play area (video)';f.setAttribute('referrerpolicy','strict-origin-when-cross-origin');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.style.cssText='width:100%;height:100%;border:0';var d=document.createElement('div');d.className='media';d.style.cssText='aspect-ratio:16/9;background:#000';d.appendChild(f);a.replaceWith(d);});})();
 </script>
 </body>
 </html>
