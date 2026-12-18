@@ -255,11 +255,18 @@ header.hero { position:relative; }
 .ghanim rect { fill:#f2d531; }
 .ghanim circle { fill:#f6f6f5; stroke:#2a2a2a; stroke-width:1; }
 .ghanim text { font-size:8px; letter-spacing:.16em; text-anchor:middle; fill:#2a2a2a; font-weight:500; }
+.ghanim .g { fill:none; stroke:#2a2a2a; stroke-width:1; stroke-dasharray:2 4; opacity:0; }
+.ghanim .g.n { animation:ghg .45s ease-out var(--d) forwards; transform:none; }
+@keyframes ghg { to { opacity:.35; } }
+.ghanim .pv { offset-path:path('M60 150 C 100 150, 110 110, 150 110 S 200 190, 240 190 S 290 90, 330 90 S 390 60, 420 60'); offset-rotate:0deg; offset-distance:0%; opacity:0; animation:ghp 2.2s ease-in-out 1.1s forwards; }
+@keyframes ghp { 0% { opacity:0; offset-distance:0%; } 8% { opacity:1; } 100% { opacity:1; offset-distance:100%; } }
+@media (prefers-reduced-motion: reduce) { .ghanim .g { animation:none; opacity:.35; } .ghanim .pv { animation:none; opacity:1; offset-distance:100%; } }
 @keyframes ghw { to { stroke-dashoffset:0; } }
 @keyframes ghn { to { opacity:1; transform:none; } }
 @media (prefers-reduced-motion: reduce) { .ghanim .w, .ghanim .n { animation:none; opacity:1; transform:none; stroke-dashoffset:0; } }
 @media (max-width: 980px) { .ghanim { display:none; } }
 @media print { .ghanim .w, .ghanim .n { animation:none; opacity:1; transform:none; stroke-dashoffset:0; } }
+@media print { .ghanim .g { animation:none; opacity:.35; } .ghanim .pv { animation:none; opacity:1; offset-distance:100%; } }
 .list div.list-t { border-bottom:0; padding:0 0 6px; }
 .list div.list-t.gap { padding-top:34px; }
 .list .lt { font-size:10.5px; letter-spacing:.3em; text-transform:uppercase; color:var(--ink); font-weight:500; position:relative; z-index:0; padding:0 .4em 0 .5em; white-space:nowrap; }
@@ -331,7 +338,7 @@ header.hero { position:relative; }
 
 <div class="wrap" id="top">
 <header class="hero">
-  <svg class="ghanim" viewBox="-4 30 474 238" aria-hidden="true" focusable="false"><path class="w" style="--d:0.3s" d="M40 120 L140 120 L140 250 L40 250 Z" pathLength="1"/><path class="w" style="--d:0.6s" d="M40 120 L80 90 L180 90 L140 120" pathLength="1"/><path class="w" style="--d:0.8s" d="M180 90 L180 220 L140 250" pathLength="1"/><rect x="58" y="160" width="50" height="16" class="n" style="--d:1.1s"/><path class="w" style="--d:1.0s" d="M230 250 L360 250 L360 222 L230 222 Z" pathLength="1"/><path class="w" style="--d:1.3s;stroke:#f2d531;stroke-width:4;stroke-linecap:round" d="M262 222 C 245 170, 300 175, 290 135 S 245 75, 300 55 S 345 120, 325 170 S 300 205, 325 222" pathLength="1"/><path class="w" style="--d:1.6s" d="M400 250 L400 120 L440 95 L440 250" pathLength="1"/><path class="w" style="--d:1.8s" d="M400 160 L440 160 M400 200 L440 200" pathLength="1"/></svg>
+  <svg class="ghanim" viewBox="-4 30 474 238" aria-hidden="true" focusable="false"><path class="w" style="--d:0.2s" d="M20 250 L450 250" pathLength="1"/><path class="w" style="--d:0.2s" d="M20 250 L20 45" pathLength="1"/><text x="9" y="60" class="n" style="--d:0.5s;font-size:12px">+</text><text x="9" y="248" class="n" style="--d:0.5s;font-size:12px">−</text><path class="g n" style="--d:0.4s" d="M105 50 L105 250"/><path class="g n" style="--d:0.5s" d="M195 50 L195 250"/><path class="g n" style="--d:0.6s" d="M285 50 L285 250"/><path class="g n" style="--d:0.7s" d="M375 50 L375 250"/><text x="60" y="264" class="n" style="--d:0.50s">AWARE</text><text x="150" y="264" class="n" style="--d:0.62s">EXPLORE</text><text x="240" y="264" class="n" style="--d:0.74s">TRY</text><text x="330" y="264" class="n" style="--d:0.86s">USE</text><text x="420" y="264" class="n" style="--d:0.98s">RETURN</text><rect x="212" y="207" width="56" height="15" class="n" style="--d:2.2s"/><text x="240" y="217.5" class="n" style="--d:2.2s">PAIN POINT</text><path class="w" style="--d:1.1s;stroke:#f2d531;stroke-width:4;stroke-linecap:round;animation-duration:2.2s" d="M60 150 C 100 150, 110 110, 150 110 S 200 190, 240 190 S 290 90, 330 90 S 390 60, 420 60" pathLength="1"/><circle cx="60" cy="150" r="5" class="n" style="--d:1.20s"/><circle cx="150" cy="110" r="5" class="n" style="--d:1.65s"/><circle cx="240" cy="190" r="5" class="n" style="--d:2.10s"/><circle cx="330" cy="90" r="5" class="n" style="--d:2.55s"/><circle cx="420" cy="60" r="5" class="n" style="--d:3.00s"/><g class="pv"><circle cx="0" cy="-27" r="4.5" style="fill:#2a2a2a;stroke:none"/><path d="M-7.5 -10 C -7.5 -20, 7.5 -20, 7.5 -10 Z" style="fill:#2a2a2a;stroke:none"/></g></svg>
   <div class="name">MARTA<b>ORSZT</b></div>
   <div class="role"><span class="hl">Product &amp; Spatial Designer</span></div>
   <p class="intro">I design objects, spaces and services from concept to production: brands and packaging, recycled-material pieces, play equipment made with CNC workshops, and award-winning interior concepts.</p>
