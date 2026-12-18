@@ -269,6 +269,9 @@ footer .meta { margin-top:22px; font-size:12px; letter-spacing:.18em; text-trans
 .dpair { display:grid; grid-template-columns:1fr 1fr; gap:16px; align-items:start; }
 .dpair img { display:block; width:100%; height:auto; cursor:zoom-in; }
 @media (max-width:800px){ .dpair { grid-template-columns:1fr; } }
+.wxrow { display:grid; grid-template-columns:1.494fr .494fr .494fr; gap:16px; align-items:center; }
+.wxrow img { display:block; width:100%; height:auto; cursor:zoom-in; }
+@media (max-width:800px){ .wxrow { grid-template-columns:1fr 1fr; } .wxrow > :first-child { grid-column:1 / -1; } }
 .lockform.inline { position:static; margin:14px 0 0; width:min(340px,100%); padding:0; background:none; backdrop-filter:none; }
 .lockform.inline.done { display:none; }
 .ux-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
@@ -396,7 +399,7 @@ header.hero { position:relative; }
     <a data-cat="2" class="card" href="#pd"><div class="thumb media"><img src="img/ux-docplanner-page1.jpg" alt="DocPlanner e-book and print graphics" style="object-position:70% 50%"></div><div class="num">07</div><div class="t">DocPlanner</div><div class="s">Communication design · 2025</div></a>
     <a data-cat="2" class="card" href="#pk"><div class="thumb media"><img src="img/ux-kocilapci-p1.jpg" alt="Koci Łapci kindergarten website" style="object-position:70% 50%"></div><div class="num">08</div><div class="t">Koci Łapci</div><div class="s">UX/UI case study · 2025</div></a>
     <a data-cat="2" class="card" href="#pcs"><div class="thumb media"><img src="img/ux-cs-1-blur.jpg" alt="Creditspring research deck (blurred, password protected)" style="object-position:70% 50%"></div><div class="num">09</div><div class="t">Creditspring</div><div class="s">Information architecture · 2025</div></a>
-    <a data-cat="2" class="card" href="#pwx"><div class="thumb media"><img src="img/ux-wx-1-blur.jpg" alt="Wulkanex service design (blurred, password protected)" style="object-position:70% 50%"></div><div class="num">10</div><div class="t">Wulkanex</div><div class="s">Service &amp; product design · 2021</div></a>
+    <a data-cat="2" class="card" href="#pwx"><div class="thumb media"><img src="img/wx-carwash.jpg" alt="Wulkanex car wash with the new branding"></div><div class="num">10</div><div class="t">Wulkanex</div><div class="s">Service &amp; product design · 2021</div></a>
     <a data-cat="2" class="card" href="#pc"><div class="thumb media"><img src="img/carfree-1.jpg" alt="CarFree app on a phone"></div><div class="num">11</div><div class="t">CarFree app</div><div class="s">Service design · Idealia</div></a>
     <a data-cat="3" class="card" href="#pf"><div class="thumb media"><img src="img/flow-1.jpg" alt="Flow washbasin unit"></div><div class="num">12</div><div class="t">Flow</div><div class="s">L'Oréal Brandstorm 2018 winner</div></a>
     <a data-cat="3" class="card" href="#pw"><div class="thumb media"><img src="img/wabi-2.jpg" alt="Wabi Sabi pavilion interior"></div><div class="num">13</div><div class="t">Wabi Sabi pavilion</div><div class="s">Interior &amp; lighting award</div></a>
@@ -620,6 +623,7 @@ header.hero { position:relative; }
     </div>
   </div>
   <div class="body" style="grid-template-columns:1fr;margin-bottom:28px"><div><p>We redesigned the service of a car workshop chain in eastern Poland. After a design and competitive audit we mapped the customer journey and shadowed staff and clients to find pain points, then proposed a new service with online booking, automated reminders, child-friendly waiting areas and a door-to-door mobile workshop. Wulkanex received a €1 million grant to implement the changes.</p></div></div>
+  <div style="margin-top:20px"><div class="wxrow"><div class="media"><img src="img/wx-carwash.jpg" alt="Night visualisation of the Wulkanex SPA car wash with the new branding on the canopy and wash bays" loading="lazy"></div><div class="media" style="background:none"><img src="img/wx-app-1.png" alt="Wulkanex app: book your service with service type, date, time and car" loading="lazy"></div><div class="media" style="background:none"><img src="img/wx-app-2.png" alt="Wulkanex app: your planned visits" loading="lazy"></div></div><div class="cap">The new branding on the car wash, and app screens for booking a service and tracking planned visits.</div></div>
   <div class="uxlock" style="margin-top:20px">
     <div class="ux-grid">
       <div class="media ux-lock" style="aspect-ratio:16/9"><img class="ux-locked" data-enc="protected/ux-wx-1.enc.txt" src="img/ux-wx-1-blur.jpg" alt="New service, app screens and branding (password protected)"></div>
