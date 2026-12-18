@@ -247,6 +247,7 @@ footer .meta { margin-top:22px; font-size:12px; letter-spacing:.18em; text-trans
 @media (max-width:800px){ .kpanels { grid-template-columns:1fr; } }
 .hj { position:relative; width:80%; margin:0 auto; aspect-ratio:1000/380; background:none; overflow:hidden; }
 .hj-in { position:absolute; left:50%; top:50%; width:1000px; height:380px; margin:-190px 0 0 -500px; transform:scale(var(--hjk,1)); }
+.hj { transition:opacity .3s ease; } .hj.hj-off { opacity:0; } .hj.hj-snap * { transition:none !important; }
 .hj-track { position:absolute; top:0; bottom:0; left:20px; right:0; transition:transform .8s cubic-bezier(.5,0,.2,1); }
 .hj-b { position:absolute; top:20px; left:calc(var(--k) * 350px); width:260px; text-align:center; opacity:0; transform:scale(.85); transition:opacity .6s ease, transform .6s cubic-bezier(.3,1.4,.5,1); }
 .hj-b.on { opacity:1; transform:none; }
@@ -822,10 +823,10 @@ catch(err){m.textContent='Wrong password. Ask me for the password.';}}
 var bs=[].slice.call(el.querySelectorAll('.hj-b')),as=[].slice.call(el.querySelectorAll('.hj-a'));var n=bs.length,step=350;
 function fit(){inn.style.setProperty('--hjk',el.clientWidth/1000);}fit();window.addEventListener('resize',fit);
 var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;var q=[],t=null,run=false;
-function reset(){bs.concat(as).forEach(function(x){x.classList.remove('on','gone');});tr.style.transform='translateX(0)';}
+function reset(){el.classList.add('hj-snap');bs.concat(as).forEach(function(x){x.classList.remove('on','gone');});tr.style.transform='translateX(0)';void el.offsetWidth;el.classList.remove('hj-snap');}
 function plan(){q=[];for(var k=0;k<n;k++){(function(k){q.push([k?600:300,function(){bs[k].classList.add('on');}]);
 if(k<n-1)q.push([1700,function(){if(k>=2){bs[k-2].classList.add('gone');as[k-2].classList.add('gone');tr.style.transform='translateX(-'+((k-1)*step)+'px)';}as[k].classList.add('on');}]);})(k);}
-q.push([3500,function(){bs.concat(as).forEach(function(x){x.classList.add('gone');});}]);q.push([900,function(){reset();plan();}]);}
+q.push([2000,function(){el.classList.add('hj-off');}]);q.push([350,function(){reset();}]);q.push([1000,function(){el.classList.remove('hj-off');plan();}]);}
 function tick(){if(!run)return;var it=q.shift();if(!it)return;t=setTimeout(function(){it[1]();tick();},rm?Math.max(it[0],2500):it[0]);}
 reset();plan();
 new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!run){run=true;tick();}else if(!e.isIntersecting&&run){run=false;clearTimeout(t);}});},{threshold:.35}).observe(el);
