@@ -236,6 +236,12 @@ footer .meta { margin-top:22px; font-size:12px; letter-spacing:.18em; text-trans
 .cf-tlock.open { filter:none; user-select:auto; background:none; }
 .lockform.inline { position:static; margin:14px 0 0; width:min(340px,100%); padding:0; background:none; backdrop-filter:none; }
 .lockform.inline.done { display:none; }
+.ux-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.ux-lock img { width:100%; height:100%; object-fit:cover; }
+.uxlock.open .ux-grid { grid-template-columns:1fr; gap:20px; }
+.uxlock.open .ux-form { display:none; }
+@media (max-width:800px){ .ux-grid { grid-template-columns:1fr; } }
+
 header.hero { position:relative; }
 .ghanim { position:absolute; left:0; top:130px; width:40%; max-width:460px; height:auto; overflow:visible; pointer-events:none; }
 .ghanim .w { fill:none; stroke:#2a2a2a; stroke-width:1; stroke-dasharray:1; stroke-dashoffset:1; animation:ghw .55s ease-out var(--d) forwards; }
@@ -332,10 +338,12 @@ header.hero { position:relative; }
   <div class="filters" role="tablist" aria-label="Filter projects by category">
     <button class="on" data-cat="0">All</button>
     <button data-cat="1"><span>01</span>Product design</button>
-    <button data-cat="2"><span>02</span>Spatial &amp; service design</button>
+    <button data-cat="2"><span>02</span>Spatial design</button>
+    <button data-cat="3"><span>03</span>UX &amp; service design</button>
   </div>
   <div class="ix-intro" data-cat="1" hidden><div class="ix-icon"><svg class="icd" viewBox="17.5 17.5 365 365" role="img" aria-label="A product box next to a sculptural form on a base"><g><polygon points="70,180 170,180 170,320 70,320"/><polyline points="70,180 110,145 210,145 170,180"/><line x1="210" y1="145" x2="210" y2="285"/><line x1="210" y1="285" x2="170" y2="320"/><rect x="92" y="215" width="56" height="22" class="accf"/><rect x="235" y="290" width="110" height="30"/><path d="M262 290 C 250 220, 300 230, 290 180 S 250 120, 300 95 S 330 160, 318 220 S 300 270, 318 290" class="acc" style="fill:none;stroke-width:6"/></g></svg></div><div><div class="ci-label">Category 01</div><div class="ix-t">Product design</div><p>Objects, packaging and brands from concept to production: kitchen appliances, awarded pieces made from waste and custom play equipment.</p><a class="ix-open" href="#cat1">Go to the section &#8594;</a></div></div>
-  <div class="ix-intro" data-cat="2" hidden><div class="ix-icon"><svg class="icd" viewBox="17.5 17.5 365 365" role="img" aria-label="A pavilion with a garden inside and a phone with a route"><g><polyline points="50,300 50,150 250,150 250,300"/><line x1="30" y1="150" x2="270" y2="150"/><line x1="30" y1="300" x2="270" y2="300"/><line x1="100" y1="150" x2="100" y2="300"/><line x1="200" y1="150" x2="200" y2="300"/><path d="M120 300 C 125 260, 150 250, 150 220 C 150 250, 175 260, 180 300" class="acc" style="fill:none;stroke-width:6"/><rect x="285" y="170" width="70" height="130" rx="10"/><rect x="300" y="200" width="40" height="22" class="accf"/><line x1="305" y1="245" x2="335" y2="245"/><line x1="305" y1="265" x2="325" y2="265"/></g></svg></div><div><div class="ci-label">Category 02</div><div class="ix-t">Spatial &amp; service design</div><p>Spaces and services built around how people use them: a salon that cleans its own water, a pavilion for a pause in the city, play areas, and a car rental app.</p><a class="ix-open" href="#cat2">Go to the section &#8594;</a></div></div>
+  <div class="ix-intro" data-cat="2" hidden><div class="ix-icon"><svg class="icd" viewBox="17.5 17.5 365 365" role="img" aria-label="A pavilion with a garden inside and a phone with a route"><g><polyline points="50,300 50,150 250,150 250,300"/><line x1="30" y1="150" x2="270" y2="150"/><line x1="30" y1="300" x2="270" y2="300"/><line x1="100" y1="150" x2="100" y2="300"/><line x1="200" y1="150" x2="200" y2="300"/><path d="M120 300 C 125 260, 150 250, 150 220 C 150 250, 175 260, 180 300" class="acc" style="fill:none;stroke-width:6"/><rect x="285" y="170" width="70" height="130" rx="10"/><rect x="300" y="200" width="40" height="22" class="accf"/><line x1="305" y1="245" x2="335" y2="245"/><line x1="305" y1="265" x2="325" y2="265"/></g></svg></div><div><div class="ci-label">Category 02</div><div class="ix-t">Spatial design</div><p>Spaces built around how people use them: a salon that cleans its own water, a pavilion for a pause in the city, and play areas.</p><a class="ix-open" href="#cat2">Go to the section &#8594;</a></div></div>
+  <div class="ix-intro" data-cat="3" hidden><div class="ix-icon"><svg class="icd" viewBox="17.5 17.5 365 365" role="img" aria-label="A phone screen, a persona and a journey line with touchpoints"><g><rect x="60" y="90" width="110" height="210" rx="14"/><rect x="80" y="125" width="70" height="26" class="accf"/><line x1="80" y1="175" x2="150" y2="175"/><line x1="80" y1="200" x2="135" y2="200"/><line x1="80" y1="225" x2="145" y2="225"/><circle cx="270" cy="120" r="30"/><path d="M225 200 C 230 165, 310 165, 315 200"/><path d="M200 270 C 240 235, 270 300, 340 250" class="acc" style="fill:none;stroke-width:6"/><circle cx="200" cy="270" r="7" class="dot"/><circle cx="270" cy="268" r="7" class="dot"/><circle cx="340" cy="250" r="7" class="dot"/></g></svg></div><div><div class="ci-label">Category 03</div><div class="ix-t">UX &amp; service design</div><p>Research, information architecture, interfaces and services: pitch storytelling for a neurotech brand, healthcare e-books, a kindergarten website, and service design projects that won funding.</p><a class="ix-open" href="#cat3">Go to the section &#8594;</a></div></div>
   <div class="grid ix-grid">
     <a data-cat="1" class="card" href="#p11"><div class="thumb media contain" style="background:#fff"><img src="img/smapp-mixer.jpg?v=2" alt="SMAPP hand mixer with a glass bowl"></div><div class="num">01</div><div class="t">SMAPP kitchen appliances</div><div class="s">Brand, packaging, product line · Idealia</div></a>
     <a data-cat="1" class="card" href="#p6"><div class="thumb media"><img src="img/trophy-led.jpg" alt="LED acrylic trophy for L'Oréal Brandstorm"></div><div class="num">02</div><div class="t">Trophies from waste</div><div class="s">L'Oréal, BCG · NAJ design</div></a>
@@ -345,7 +353,12 @@ header.hero { position:relative; }
     <a data-cat="2" class="card" href="#pw"><div class="thumb media"><img src="img/wabi-2.jpg" alt="Wabi Sabi pavilion interior"></div><div class="num">06</div><div class="t">Wabi Sabi pavilion</div><div class="s">Interior &amp; lighting award</div></a>
     <a data-cat="2" class="card" href="#p8"><div class="thumb media"><img src="img/portlodz-render.jpg" alt="Rendering of the Port Łódź Junior underwater play area"></div><div class="num">07</div><div class="t">Port Łódź Junior</div><div class="s">Indoor play area · Sun+ 2019–20</div></a>
     <a data-cat="2" class="card" href="#p9"><div class="thumb media"><img src="img/miechow-1.jpg" alt="Rocket climber and tower at the Planetary playground in Miechów"></div><div class="num">08</div><div class="t">Planetary playground</div><div class="s">Miechów · Sun+ 2019–21</div></a>
-    <a data-cat="2" class="card" href="#pc"><div class="thumb media"><img src="img/carfree-1.jpg" alt="CarFree app on a phone"></div><div class="num">09</div><div class="t">CarFree app</div><div class="s">Service design · Idealia</div></a>
+    <a data-cat="3" class="card" href="#pn"><div class="thumb media"><img src="img/ux-neurable-2.jpg" alt="Neurable data visualization slides" style="object-position:70% 50%"></div><div class="num">09</div><div class="t">Neurable</div><div class="s">Pitch deck &amp; data visualization · 2024</div></a>
+    <a data-cat="3" class="card" href="#pd"><div class="thumb media"><img src="img/ux-docplanner.jpg" alt="DocPlanner e-book and print graphics" style="object-position:70% 50%"></div><div class="num">10</div><div class="t">DocPlanner</div><div class="s">Communication design · 2025</div></a>
+    <a data-cat="3" class="card" href="#pk"><div class="thumb media"><img src="img/ux-kocilapci.jpg" alt="Koci Łapci kindergarten website" style="object-position:70% 50%"></div><div class="num">11</div><div class="t">Koci Łapci</div><div class="s">UX/UI case study · 2025</div></a>
+    <a data-cat="3" class="card" href="#pcs"><div class="thumb media"><img src="img/ux-cs-1-blur.jpg" alt="Creditspring research deck (blurred, password protected)" style="object-position:70% 50%"></div><div class="num">12</div><div class="t">Creditspring</div><div class="s">Information architecture · 2025</div></a>
+    <a data-cat="3" class="card" href="#pwx"><div class="thumb media"><img src="img/ux-wx-1-blur.jpg" alt="Wulkanex service design (blurred, password protected)" style="object-position:70% 50%"></div><div class="num">13</div><div class="t">Wulkanex</div><div class="s">Service &amp; product design · 2021</div></a>
+    <a data-cat="3" class="card" href="#pc"><div class="thumb media"><img src="img/carfree-1.jpg" alt="CarFree app on a phone"></div><div class="num">14</div><div class="t">CarFree app</div><div class="s">Service design · Idealia</div></a>
   </div>
 </section>
 
@@ -459,10 +472,10 @@ header.hero { position:relative; }
   <div class="ci-icon"><svg class="icd" viewBox="17.5 17.5 365 365" role="img" aria-label="A pavilion with a garden inside and a phone with a route"><g><polyline points="50,300 50,150 250,150 250,300"/><line x1="30" y1="150" x2="270" y2="150"/><line x1="30" y1="300" x2="270" y2="300"/><line x1="100" y1="150" x2="100" y2="300"/><line x1="200" y1="150" x2="200" y2="300"/><path d="M120 300 C 125 260, 150 250, 150 220 C 150 250, 175 260, 180 300" class="acc" style="fill:none;stroke-width:6"/><rect x="285" y="170" width="70" height="130" rx="10"/><rect x="300" y="200" width="40" height="22" class="accf"/><line x1="305" y1="245" x2="335" y2="245"/><line x1="305" y1="265" x2="325" y2="265"/></g></svg></div>
   <div class="ci-text">
     <div class="ci-label">Category 02</div>
-    <div class="ci-title" role="heading" aria-level="2"><span class="hl">Spatial &amp; service design</span></div>
-    <p>Spaces and services built around how people use them: a salon that cleans its own water, a pavilion for a pause in the city, play areas, and a car rental app.</p>
-    <div class="ci-tools">Interior concept · lighting · play spaces · service design · app concept</div>
-    <div class="ci-links"><a href="#pf">Flow</a><a href="#pw">Wabi Sabi pavilion</a><a href="#p8">Port Łódź Junior</a><a href="#p9">Planetary playground</a><a href="#pc">CarFree app</a></div>
+    <div class="ci-title" role="heading" aria-level="2"><span class="hl">Spatial design</span></div>
+    <p>Spaces built around how people use them: a salon that cleans its own water, a pavilion for a pause in the city, and play areas.</p>
+    <div class="ci-tools">Interior concept · lighting · play spaces</div>
+    <div class="ci-links"><a href="#pf">Flow</a><a href="#pw">Wabi Sabi pavilion</a><a href="#p8">Port Łódź Junior</a><a href="#p9">Planetary playground</a></div>
   </div>
 </section>
 <section class="proj zoomable" id="pf">
@@ -544,9 +557,102 @@ header.hero { position:relative; }
       <div class="cap" style="grid-column:1/-1">Photos: <a href="https://powsinogi.eu/miechow-i-planetarny-plac-zabaw-w-parku-miejskim/">Powsinogi</a>, published with permission.</div>
     </div>
 </section>
+<section class="cat-intro" id="cat3">
+  <div class="ci-icon"><svg class="icd" viewBox="17.5 17.5 365 365" role="img" aria-label="A phone screen, a persona and a journey line with touchpoints"><g><rect x="60" y="90" width="110" height="210" rx="14"/><rect x="80" y="125" width="70" height="26" class="accf"/><line x1="80" y1="175" x2="150" y2="175"/><line x1="80" y1="200" x2="135" y2="200"/><line x1="80" y1="225" x2="145" y2="225"/><circle cx="270" cy="120" r="30"/><path d="M225 200 C 230 165, 310 165, 315 200"/><path d="M200 270 C 240 235, 270 300, 340 250" class="acc" style="fill:none;stroke-width:6"/><circle cx="200" cy="270" r="7" class="dot"/><circle cx="270" cy="268" r="7" class="dot"/><circle cx="340" cy="250" r="7" class="dot"/></g></svg></div>
+  <div class="ci-text">
+    <div class="ci-label">Category 03</div>
+    <div class="ci-title" role="heading" aria-level="2"><span class="hl">UX &amp; service design</span></div>
+    <p>Research, information architecture, interfaces and services: pitch storytelling for a neurotech brand, healthcare e-books, a kindergarten website, and service design projects that won funding.</p>
+    <div class="ci-tools">User research · information architecture · personas &amp; journey maps · UX/UI · storytelling · Figma</div>
+    <div class="ci-links"><a href="#pn">Neurable</a><a href="#pd">DocPlanner</a><a href="#pk">Koci Łapci</a><a href="#pcs">Creditspring</a><a href="#pwx">Wulkanex</a><a href="#pc">CarFree app</a></div>
+  </div>
+</section>
+<section class="proj zoomable" id="pn">
+  <div class="head">
+    <div><div class="n">09</div><h3>Neurable: pitch deck storytelling and data visualization</h3>
+      <a class="live" href="https://neurable.com">neurable.com</a></div>
+    <div class="facts">
+      <div><span class="k">Role</span>UX/UI designer</div>
+      <div><span class="k">Scope</span>Audit, strategy, UX design, graphic design &amp; animation</div>
+      <div><span class="k">Year</span>2024</div>
+    </div>
+  </div>
+  <div class="body" style="grid-template-columns:1fr;margin-bottom:28px"><div><p>Neurable builds EEG-based brain-computer interface technology into everyday products, from focus tracking at work to early illness detection. Its website and decks did not say clearly what the brand offers or how it helps people. I built a new storyline on the hero’s journey, so the audience sees its own problem, the guide and the plan, and designed data visualizations that make the EEG results easy to read.</p></div></div>
+  <div style="margin-top:20px"><div class="media" style="aspect-ratio:16/9"><img src="img/ux-neurable-1.jpg" alt="Neurable slide: hero’s journey storyline and the technology timeline from 2011 to 2024" loading="lazy"></div><div class="cap">Storyline based on the hero’s journey, and Neurable’s tech evolution in the deck.</div></div>
+  <div style="margin-top:20px"><div class="media" style="aspect-ratio:16/9"><img src="img/ux-neurable-2.jpg" alt="Neurable slide: EEG charts comparing neurotypical and ADHD focus, and an animated app presentation" loading="lazy"></div><div class="cap">Data visualization proposed for the tools, and animated app screens.</div></div>
+</section>
+<section class="proj zoomable" id="pd">
+  <div class="head">
+    <div><div class="n">10</div><h3>DocPlanner: e-books and communication design</h3>
+      <a class="live" href="https://www.znanylekarz.pl">znanylekarz.pl</a></div>
+    <div class="facts">
+      <div><span class="k">Client</span>ZnanyLekarz, DocPlanner group</div>
+      <div><span class="k">Role</span>UX &amp; graphic designer</div>
+      <div><span class="k">Scope</span>UX design of e-books, graphic design for digital and print</div>
+      <div><span class="k">Year</span>2025</div>
+    </div>
+  </div>
+  <div class="body" style="grid-template-columns:1fr;margin-bottom:28px"><div><p>ZnanyLekarz connects patients with healthcare providers. I designed e-books for doctors and clinics, using UX principles to turn marketing material into a clear story: content hierarchy, narrative flow and easy-to-scan pages. I also made printed and digital graphics for the launch in Siedlce, Poland.</p></div></div>
+  <div style="margin-top:20px"><div class="media" style="aspect-ratio:16/9"><img src="img/ux-docplanner.jpg" alt="DocPlanner slide: e-book spreads about tools for healthcare providers, a bus wrap and a ZnanyLekarz banner" loading="lazy"></div><div class="cap">E-book about tools for healthcare providers, dentistry and AI assistants, and graphics for the Siedlce launch.</div></div>
+</section>
+<section class="proj zoomable" id="pk">
+  <div class="head">
+    <div><div class="n">11</div><h3>Koci Łapci: a website for an inclusive kindergarten</h3>
+      <a class="live" href="https://koci-lapci.pl">koci-lapci.pl</a></div>
+    <div class="facts">
+      <div><span class="k">Role</span>UX/UI designer</div>
+      <div><span class="k">Scope</span>Research, strategy, UX and UI design, testing, graphic design, UX writing</div>
+      <div><span class="k">Year</span>2025</div>
+      <div><span class="k">Result</span>22 enquiries through the contact form in the first week</div>
+    </div>
+  </div>
+  <div class="body" style="grid-template-columns:1fr;margin-bottom:28px"><div><p>Koci Łapci is an inclusive kindergarten that needed a website for busy, caring parents. I designed it to communicate trust, warmth and inclusive values while staying simple to use: clear information architecture, accessible design, and one visual system that carries over to flyers and large signage. Responsive call-to-action buttons open maps, calls and email in one tap.</p></div></div>
+  <div style="margin-top:20px"><div class="media" style="aspect-ratio:16/9"><img src="img/ux-kocilapci.jpg" alt="Koci Łapci slide: landing page with watercolour illustrations, information architecture and mobile screens" loading="lazy"></div><div class="cap">Landing page, information architecture and responsive contact buttons.</div></div>
+</section>
+<section class="proj zoomable" id="pcs">
+  <div class="head">
+    <div><div class="n">12</div><h3>Creditspring: information architecture for research and product strategy</h3></div>
+    <div class="facts">
+      <div><span class="k">Role</span>UX &amp; graphic designer</div>
+      <div><span class="k">Scope</span>Information architecture for research and product development strategy, UX design</div>
+      <div><span class="k">Year</span>2025</div>
+      <div><span class="k">Team</span>A. Ballaun, M. Orszt</div>
+    </div>
+  </div>
+  <div class="body" style="grid-template-columns:1fr;margin-bottom:28px"><div><p>Creditspring is an interest-free loan subscription that helps members build a better credit score while keeping access to credit. I organised new and existing user research into an information architecture that guides product development strategy, and designed branded decks that present the insights, personas, journeys and possible directions.</p></div></div>
+  <div class="uxlock" style="margin-top:20px">
+    <div class="ux-grid">
+      <div class="media ux-lock" style="aspect-ratio:16/9"><img class="ux-locked" data-enc="protected/ux-cs-1.enc.txt" src="img/ux-cs-1-blur.jpg" alt="Research summary deck (password protected)"></div>
+      <div class="media ux-lock" style="aspect-ratio:16/9"><img class="ux-locked" data-enc="protected/ux-cs-2.enc.txt" src="img/ux-cs-2-blur.jpg" alt="Persona and user journey (password protected)"></div>
+      <div class="media ux-lock" style="aspect-ratio:16/9"><img class="ux-locked" data-enc="protected/ux-cs-3.enc.txt" src="img/ux-cs-3-blur.jpg" alt="Persona goals and pains (password protected)"></div>
+    </div>
+    <form class="lockform inline ux-form" onsubmit="uxUnlock(event,this)"><div class="lockk">Confidential client work · research deck, personas and journeys</div><div class="lockrow"><input type="password" placeholder="Password" autocomplete="off" aria-label="Password"><button type="submit">Unlock</button></div><div class="lockmsg">Ask me for the password.</div></form>
+  </div>
+</section>
+<section class="proj zoomable" id="pwx">
+  <div class="head">
+    <div><div class="n">13</div><h3>Wulkanex: service design for a chain of car workshops</h3></div>
+    <div class="facts">
+      <div><span class="k">Studio</span>Idealia</div>
+      <div><span class="k">Role</span>Service designer, team lead</div>
+      <div><span class="k">Scope</span>Audit, strategy, service design, UX/UI, graphic design</div>
+      <div><span class="k">Year</span>2021</div>
+      <div><span class="k">Team</span>M. Orszt (lead), D. Pazdzior, A. Węglińska</div>
+    </div>
+  </div>
+  <div class="body" style="grid-template-columns:1fr;margin-bottom:28px"><div><p>We redesigned the service of a car workshop chain in eastern Poland. After a design and competitive audit we mapped the customer journey and shadowed staff and clients to find pain points, then proposed a new service with online booking, automated reminders, child-friendly waiting areas and a door-to-door mobile workshop. Wulkanex received a €1 million grant to implement the changes.</p></div></div>
+  <div class="uxlock" style="margin-top:20px">
+    <div class="ux-grid">
+      <div class="media ux-lock" style="aspect-ratio:16/9"><img class="ux-locked" data-enc="protected/ux-wx-1.enc.txt" src="img/ux-wx-1-blur.jpg" alt="New service, app screens and branding (password protected)"></div>
+      <div class="media ux-lock" style="aspect-ratio:16/9"><img class="ux-locked" data-enc="protected/ux-wx-2.enc.txt" src="img/ux-wx-2-blur.jpg" alt="Target groups, persona and empathy map (password protected)"></div>
+      <div class="media ux-lock" style="aspect-ratio:16/9"><img class="ux-locked" data-enc="protected/ux-wx-3.enc.txt" src="img/ux-wx-3-blur.jpg" alt="Emotion map and customer journey map (password protected)"></div>
+    </div>
+    <form class="lockform inline ux-form" onsubmit="uxUnlock(event,this)"><div class="lockk">Confidential client work · research, personas and journey maps</div><div class="lockrow"><input type="password" placeholder="Password" autocomplete="off" aria-label="Password"><button type="submit">Unlock</button></div><div class="lockmsg">Ask me for the password.</div></form>
+  </div>
+</section>
 <section class="proj zoomable" id="pc">
   <div class="head">
-    <div><div class="n">09</div><h3>CarFree: car rental without the queue</h3></div>
+    <div><div class="n">14</div><h3>CarFree: car rental without the queue</h3></div>
     <div class="facts">
       <div><span class="k">Studio</span>Idealia</div>
       <div><span class="k">Team</span>Marta Orszt (lead), D. Pazdzior, A. Węglińska</div>
@@ -658,7 +764,7 @@ d.forEach(function(x,i){x.addEventListener('click',function(ev){ev.stopPropagati
 (function(){var box=document.getElementById('lbx'),bi=box.querySelector('img'),cap=box.querySelector('.lc'),list=[],i=0;
 function show(n){i=(n+list.length)%list.length;bi.src=list[i].src;bi.alt=list[i].alt;cap.textContent=(i+1)+' / '+list.length;}
 function close(){box.classList.remove('on');document.body.style.overflow='';}
-document.addEventListener('click',function(e){var t=e.target;if(t.tagName==='IMG'&&t.closest('#p10 .mgrid, #p10 .jrow, #p12 .mgrid, #p11, .zoomable')){var sec=t.closest('section');list=Array.prototype.slice.call(sec.querySelectorAll('.mgrid img, .jrow img, .proj-img img, figure img, .media img')).filter(function(i){return i.closest('#p10 .mgrid, #p10 .jrow, #p12 .mgrid, #p11, .zoomable');});show(list.indexOf(t));box.classList.add('on');document.body.style.overflow='hidden';}});
+document.addEventListener('click',function(e){var t=e.target;if(t.tagName==='IMG'&&!t.classList.contains('ux-locked')&&t.closest('#p10 .mgrid, #p10 .jrow, #p12 .mgrid, #p11, .zoomable')){var sec=t.closest('section');list=Array.prototype.slice.call(sec.querySelectorAll('.mgrid img, .jrow img, .proj-img img, figure img, .media img')).filter(function(i){return !i.classList.contains('ux-locked')&&i.closest('#p10 .mgrid, #p10 .jrow, #p12 .mgrid, #p11, .zoomable');});show(list.indexOf(t));box.classList.add('on');document.body.style.overflow='hidden';}});
 box.addEventListener('click',function(e){if(e.target.classList.contains('lp')){show(i-1);}else if(e.target.classList.contains('ln')){show(i+1);}else if(e.target!==bi){close();}});
 document.addEventListener('keydown',function(e){if(!box.classList.contains('on'))return;if(e.key==='Escape')close();else if(e.key==='ArrowLeft')show(i-1);else if(e.key==='ArrowRight')show(i+1);});
 })();
@@ -666,6 +772,14 @@ document.addEventListener('keydown',function(e){if(!box.classList.contains('on')
 <script>
 (function(){var a=document.getElementById('plYt');if(!a)return;if(!/github\.io$/.test(location.hostname))return;
 a.addEventListener('click',function(e){e.preventDefault();var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/4rrKi9n3x1o?autoplay=1';f.title='Port Łódź Junior play area (video)';f.setAttribute('referrerpolicy','strict-origin-when-cross-origin');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.style.cssText='width:100%;height:100%;border:0';var d=document.createElement('div');d.className='media';d.style.cssText='aspect-ratio:16/9;background:#000';d.appendChild(f);a.replaceWith(d);});})();
+</script>
+<script>
+async function uxUnlock(e,f){e.preventDefault();var m=f.querySelector('.lockmsg'),pw=f.querySelector('input').value;m.textContent='Checking…';
+try{var imgs=[].slice.call(document.querySelectorAll('img.ux-locked'));
+for(var i=0;i<imgs.length;i++){var t=await (await fetch(imgs[i].dataset.enc)).text();imgs[i].src=URL.createObjectURL(new Blob([await plDec(t,pw)],{type:'image/jpeg'}));imgs[i].classList.remove('ux-locked');}
+document.querySelectorAll('.uxlock').forEach(function(b){b.classList.add('open');});
+if(typeof plOpen==='function')plOpen(pw).catch(function(){});}
+catch(err){m.textContent='Wrong password. Ask me for the password.';}}
 </script>
 </body>
 </html>
