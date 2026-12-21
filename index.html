@@ -243,6 +243,8 @@ footer .meta { margin-top:22px; font-size:12px; letter-spacing:.18em; text-trans
 .plplay:hover, .plplay:focus-visible { max-width:320px; background:#141414; }
 .plplay:hover span, .plplay:focus-visible span { opacity:1; }
 @media print { .plplay { display:none; } }
+.cloudpair { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+@media (max-width:800px){ .cloudpair { grid-template-columns:1fr; } }
 .lockform.inline { position:static; margin:14px 0 0; width:min(340px,100%); padding:0; background:none; backdrop-filter:none; }
 .lockform.inline.done { display:none; }
 header.hero { position:relative; }
@@ -508,6 +510,7 @@ header.hero { position:relative; }
       <div class="ws"><b>v</b><div><h4>Fitting to the scan</h4><p>The model is exported as a mesh and compared with the point cloud in CloudCompare. Mismatches caused by modelling go back into the parameters. For the dome, one eighth was modelled from the most detailed part of the cloud. Complex elements need several rounds of fitting.</p></div></div>
     </div>
   </div>
+  <div style="margin-bottom:40px"><div class="cloudpair"><div class="media" style="aspect-ratio:1/1;background:#000"><video src="vid/mafra-dome-cloud-1.mp4" poster="img/mafra-dome-cloud-1.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Point cloud of the basilica dome and its lantern, turning" style="width:100%;height:100%;object-fit:cover;display:block"></video></div><div class="media" style="aspect-ratio:1/1;background:#000"><video src="vid/mafra-dome-cloud-2.mp4" poster="img/mafra-dome-cloud-2.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Point cloud of the basilica dome seen from below and from the side" style="width:100%;height:100%;object-fit:cover;display:block"></video></div></div><div class="cap">The basilica dome as a point cloud, from the laser scan and drone survey.</div></div>
   <div class="vault" style="margin-bottom:40px">
     <div class="k" style="margin-bottom:12px">Example of parametrization: rectangular vault</div>
     <div class="steps v" role="img" aria-label="Animated walkthrough of the rectangular vault parametrization in Grasshopper">
