@@ -68,7 +68,7 @@ section { padding:72px 0; border-top:.5px solid var(--line); }
 .ci-links { display:flex; flex-wrap:wrap; gap:8px 28px; }
 .ci-links a { font-size:12px; font-weight:500; letter-spacing:.18em; text-transform:uppercase; color:var(--ink); text-decoration:none; padding-bottom:3px; border-bottom:2px solid var(--hl); }
 .ci-links a:hover { border-bottom-width:4px; }
-@media (max-width:800px){ .ma-top, #ma > div:first-child, #playground, .pg-photos, #portlodz { grid-template-columns:1fr !important; } }
+@media (max-width:800px){ .ma-top, #ma > div:first-child, #playground, .pg-photos, #portlodz, .wabi-dwg { grid-template-columns:1fr !important; } }
 @media (max-width:800px){ .ix-intro, .cat-intro { grid-template-columns:1fr; gap:20px; } .ci-icon, .ix-icon { max-width:200px; } }
 .ix-head { display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; border-bottom:1.5px solid var(--ink); padding-bottom:10px; margin-bottom:20px; }
 .ix-n { font-size:18px; color:var(--mute); font-weight:300; }
@@ -772,7 +772,7 @@ header.hero { position:relative; }
   <div class="head">
     <div><div class="n">17</div><h3>Wabi Sabi: a modular pavilion for a pause in the city</h3></div>
     <div class="facts">
-      <div><span class="k">Competition</span>Cracow University of Technology</div>
+      <div><span class="k">Competition</span>Młodzi do SARP: Wnętrze Światło Cień (Interior, Light, Shadow), SARP Kraków, 2018</div>
       <div><span class="k">Awards</span>Best lighting concept, best interior design concept</div>
       <div><span class="k">Scope</span>Interior and lighting concept, modular pavilion</div>
     </div>
@@ -782,6 +782,17 @@ header.hero { position:relative; }
     <div class="body" style="grid-template-columns:1fr;margin:0"><div><p>Phones and social media keep us in touch with everyone except ourselves. Wabi Sabi asks what would happen if pavilions appeared in city centres where people could spend a moment alone. An inner garden is the backdrop for a tea ceremony, ikebana lessons, talks and relaxation sessions.</p></div></div>
   </div>
   <div class="media" style="aspect-ratio:1312/469"><img src="img/wabi-1.jpg" alt="Glass pavilion around an inner garden at dusk" loading="lazy"></div>
+  <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px" class="wabi-dwg">
+    <div class="media contain" style="background:#fff;aspect-ratio:1533/2000"><img style="width:100%;height:100%;object-fit:contain" src="img/wabi-drawing-1.jpg" alt="Pavilion plan around the inner garden, with a section and elevation" loading="lazy"></div>
+    <div class="media contain" style="background:#fff;aspect-ratio:1447/2000"><img style="width:100%;height:100%;object-fit:contain" src="img/wabi-drawing-2.jpg" alt="Interior plan with the garden, tea rooms and entrance, and an interior elevation" loading="lazy"></div>
+    <div class="media contain" style="background:#fff;aspect-ratio:1454/2000"><img style="width:100%;height:100%;object-fit:contain" src="img/wabi-drawing-3.jpg" alt="Reflected ceiling and lighting plan, with an elevation of the lit ceiling panels" loading="lazy"></div>
+  </div>
+  <div class="cap">Plan and sections, the interior layout, and the ceiling and lighting plan.</div>
+  <div class="pair" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;margin-top:24px">
+    <div><div class="media" style="aspect-ratio:3/2;background:#111"><img id="wabiRef" src="img/wabi-ref-1.jpg" alt="Inspiration board: Japanese timber frames, shoji screens and woodblock prints" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover"></div></div>
+    <div class="body" style="grid-template-columns:1fr;margin:0"><div><div class="k">Inspiration</div><p>Exposed Japanese timber frames, shoji screens that filter light, a joinery model and Hokusai's woodblock prints set the mood for the light and shadow inside the pavilion.</p><p class="cap" style="margin-top:12px">Reference images collected for the concept. They are not my own work.</p></div></div>
+  </div>
+<script>(function(){var im=document.getElementById('wabiRef');if(!im||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var n=7,i=1;for(var k=2;k<=n;k++){new Image().src='img/wabi-ref-'+k+'.jpg';}setInterval(function(){i=i%n+1;im.src='img/wabi-ref-'+i+'.jpg';},700);})();</script>
 </section>
 <section class="proj" id="p9">
   <div class="head">

@@ -273,6 +273,13 @@ header.hero { position:relative; }
 .golecin-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:16px; align-items:start; }
 .golecin-grid .stack { display:grid; gap:16px; }
 @media (max-width:760px){ .golecin-grid { grid-template-columns:1fr; } }
+
+.xfade4 { position:relative; }
+.xfade4 img { display:block; width:100%; height:auto; }
+.xfade4 img:not(:first-child) { position:absolute; inset:0; height:100%; object-fit:cover; opacity:0; animation:xfade4 16s ease-in-out infinite; }
+.xfade4 img:nth-child(2) { animation-delay:4s; } .xfade4 img:nth-child(3) { animation-delay:8s; } .xfade4 img:nth-child(4) { animation-delay:12s; }
+@keyframes xfade4 { 0% { opacity:0; } 6%,25% { opacity:1; } 31%,100% { opacity:0; } }
+@media (prefers-reduced-motion: reduce) { .xfade4 img:not(:first-child) { animation:none; } }
 </style>
 <script type="application/ld+json">
 {
@@ -893,6 +900,7 @@ header.hero { position:relative; }
       <div><span><a href="https://www.whitemad.pl/rewitalizacja-wytworni-alkoholu-w-poznaniu-ceglany-budynek-wyglada-jak-nowy/">Manufaktura Stare Miasto, Poznań</a> · construction details, plan changes, interiors</span><span>Kostka &amp; Kurka</span></div>
       <div><span><a href="https://www.propertydesign.pl/design/185/biurowy_kupiec_poznanski_w_nowej_odslonie_to_projekt_kostka_kurka,22889.html">Kupiec Poznański office renovation</a> · survey, interior design</span><span>Kostka &amp; Kurka</span></div>
       <div><span>Concept design, development and visualisation, 7+ projects in Toruń</span><span>RDV Architekci, 2017–18</span></div>
+      <div><span><a href="#swiecie">Teutonic Castle grounds, Świecie</a> · revitalisation masterplan and modular pavilions, with K. Nowakowska and W. Stochmal</span><span>Student project, UAP Poznań</span></div>
       <div><span><a href="#golecin">Golęcin sports and recreation park, Poznań</a> · masterplan renders and graphics, team with W. Stochmal and K. Smutek</span><span>For A. Kurzawski and K. Piechocki</span></div>
       <div><span><a href="#ma">To aim and to find yourself, Porreiras, Portugal</a> · MA diploma: pilgrims' centre and village revitalisation</span><span>University of the Arts Poznań, 2019</span></div>
     </div>
@@ -948,6 +956,19 @@ header.hero { position:relative; }
       <div><div class="media"><img src="img/golecin-square.jpg" alt="Render of the start square with wide seating steps beside a white hall" loading="lazy" style="display:block;width:100%;height:auto"></div><div class="cap">The start square.</div></div>
       <div><div class="media"><img src="img/golecin-fields.jpg" alt="Render of the open sports fields with the skate park and pool hall behind" loading="lazy" style="display:block;width:100%;height:auto"></div><div class="cap">Open fields, looking towards the skate park and the pool.</div></div>
     </div>
+  </div>
+  <div class="swiecie" id="swiecie" style="margin-top:48px">
+    <div style="display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:end;margin-bottom:24px" class="golecin-head">
+      <div><div class="k" style="font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);margin-bottom:8px">Revitalisation of the Teutonic Castle grounds, Świecie</div><p style="margin:0">A plan for the grounds of the Teutonic Knights' castle in Świecie and its surroundings, built around the town's cultural life: traditions, music and sports events, archaeology workshops and food festivals. Modular timber pavilions act as small architecture in the landscape. Each module can be closed or open, and the simple structure lets the buildings grow with the needs of residents and visitors. The site is zoned for entry, events, education, camping and rest, and the programme changes with the seasons, from spring garden workshops and summer concerts to autumn bonfires and a winter ice rink in the castle courtyard.</p></div>
+      <div class="facts"><div><span class="k">Team</span>Kamila Nowakowska, Weronika Stochmal, Marta Orszt</div><div><span class="k">Studio</span>Workplace design studio, 4th year of architecture, led by Prof. Wojciech Bonenberg and Dr Natalia Regimowicz</div><div><span class="k">Scope</span>Masterplan, modular pavilions, visualisations</div></div>
+    </div>
+    <div class="media xfade4" style="margin-bottom:8px"><img src="img/swiecie-spring.jpg" alt="Spring: a timber workshop pavilion with raised vegetable beds and children playing" loading="lazy"><img src="img/swiecie-summer.jpg" alt="" aria-hidden="true" loading="lazy"><img src="img/swiecie-autumn.jpg" alt="" aria-hidden="true" loading="lazy"><img src="img/swiecie-winter.jpg" alt="" aria-hidden="true" loading="lazy"></div>
+    <div class="cap" style="margin-bottom:16px">One place through the year: the spring workshops, the summer restaurant by the castle, an autumn bonfire, and the winter ice rink and Christmas market.</div>
+    <div class="media contain" style="background:#fff;aspect-ratio:4331/3032;margin-bottom:8px"><img style="width:100%;height:100%;object-fit:contain" src="img/swiecie-board-1.jpg" alt="Board 1: site plan of the castle grounds with legend, zoning diagram (entry, events, education, camping, rest) and the wall build-up and module diagrams" loading="lazy"></div>
+    <div class="cap" style="margin-bottom:16px">Site plan, zoning and the modular construction.</div>
+    <div class="media contain" style="background:#fff;aspect-ratio:2400/886;margin-bottom:8px"><img style="width:100%;height:100%;object-fit:contain" src="img/swiecie-drawings-2.jpg" alt="Spring and summer programmes with plans, elevations and axonometrics of the workshop pavilion and the restaurant" loading="lazy"></div>
+    <div class="media contain" style="background:#fff;aspect-ratio:2400/886;margin-bottom:8px"><img style="width:100%;height:100%;object-fit:contain" src="img/swiecie-drawings-3.jpg" alt="Autumn and winter programmes with plans and axonometrics of the stage, information point, playground and toilets" loading="lazy"></div>
+    <div class="cap">Seasonal programmes, and plans, elevations and axonometrics of each pavilion.</div>
   </div>
 </section>
 
