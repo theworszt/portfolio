@@ -307,6 +307,7 @@ header.hero { position:relative; }
 .list .lt { font-size:10.5px; letter-spacing:.3em; text-transform:uppercase; color:var(--ink); font-weight:500; position:relative; z-index:0; padding:0 .4em 0 .5em; white-space:nowrap; }
 .list .lt::before { content:''; position:absolute; left:0; right:0; top:50%; bottom:0; background:var(--hl); z-index:-1; }
 .portrait { display:block; width:144px; height:144px; object-fit:cover; margin:0 0 22px; filter:grayscale(1); }
+@media (max-width:700px){.totoro-top{grid-template-columns:1fr !important}}
 </style>
 <script type="application/ld+json">
 {
@@ -827,7 +828,8 @@ header.hero { position:relative; }
       <div><span class="k">Scope</span>Interior design, brand identity, illustration, visualisation</div>
     </div>
   </div>
-  <div class="body" style="grid-template-columns:1fr">
+  <div class="body totoro-top" style="grid-template-columns:1fr 1fr;align-items:center">
+    <div><div class="media" style="background:#fff;aspect-ratio:1248/831"><img src="img/totoro-sketch.jpg?v=2" alt="Hand sketch: an oversized blue plush figure next to a child, showing the scale of the play figures" loading="lazy" style="display:block;width:100%;height:100%;object-fit:contain"></div><div class="cap">Sketch of a plush play figure at child scale.</div></div>
     <div><p>A restaurant where families can eat in peace while children play close by. The layout places a soft play area with oversized plush figures and bean bags in the middle of the hall, with family tables around it so parents can always see their children. The watercolour logo and mascot carry the same soft blue palette through the interior.</p><p class="cap" style="margin-top:12px">Unbuilt student concept for a family restaurant, inspired by the characters of My Neighbour Totoro (© Studio Ghibli).</p></div>
   </div>
   <div class="hero-img media"><img src="img/totoro-interior-2.jpg?v=3" alt="Restaurant hall with a play area, large plush figures and family tables" loading="lazy"></div>
