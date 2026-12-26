@@ -135,7 +135,7 @@ section { padding:72px 0; border-top:.5px solid var(--line); }
 .archlib-note { font-size:14px; margin:16px 0 0; }
 .archlib-example { margin-top:32px; padding-top:24px; border-top:.5px solid var(--line); display:grid; gap:28px; }
 .archlib-example .k { margin-bottom:0; }
-@media (max-width:700px){ .tilab > div:first-child, .tilab .pair, .tilab-renders, .uavpub-text, .igreja-grid { grid-template-columns:1fr !important; } #p5b .trio, .uavpub .trio { grid-template-columns:1fr !important; } .archlib-grid { grid-template-columns:1fr; } .archlib-arrow svg { transform:rotate(90deg); } .archlib-steps { grid-template-columns:1fr; } }
+@media (max-width:700px){ .tilab > div:first-child, .golecin-head, .golecin .pair, .tilab .pair, .tilab-renders, .uavpub-text, .igreja-grid { grid-template-columns:1fr !important; } #p5b .trio, .uavpub .trio { grid-template-columns:1fr !important; } .archlib-grid { grid-template-columns:1fr; } .archlib-arrow svg { transform:rotate(90deg); } .archlib-steps { grid-template-columns:1fr; } }
 .vault-flow { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:32px; align-items:start; margin-top:32px; }
 .vault-flow img { width:100%; height:auto; display:block; }
 @media (max-width:700px){ .vault-flow { grid-template-columns:1fr; } }
@@ -264,6 +264,15 @@ header.hero { position:relative; }
 .list .lt { font-size:10.5px; letter-spacing:.3em; text-transform:uppercase; color:var(--ink); font-weight:500; position:relative; z-index:0; padding:0 .4em 0 .5em; white-space:nowrap; }
 .list .lt::before { content:''; position:absolute; left:0; right:0; top:50%; bottom:0; background:var(--hl); z-index:-1; }
 .portrait { display:block; width:144px; height:144px; object-fit:cover; margin:0 0 22px; filter:grayscale(1); }
+
+.xfade { position:relative; }
+.xfade img { display:block; width:100%; height:auto; }
+.xfade img + img { position:absolute; inset:0; height:100%; object-fit:contain; opacity:0; animation:xfade 9s ease-in-out infinite; }
+@keyframes xfade { 0%,35% { opacity:0; } 50%,85% { opacity:1; } 100% { opacity:0; } }
+@media (prefers-reduced-motion: reduce) { .xfade img + img { animation:none; } }
+.golecin-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:16px; align-items:start; }
+.golecin-grid .stack { display:grid; gap:16px; }
+@media (max-width:760px){ .golecin-grid { grid-template-columns:1fr; } }
 </style>
 <script type="application/ld+json">
 {
@@ -884,6 +893,7 @@ header.hero { position:relative; }
       <div><span><a href="https://www.whitemad.pl/rewitalizacja-wytworni-alkoholu-w-poznaniu-ceglany-budynek-wyglada-jak-nowy/">Manufaktura Stare Miasto, Poznań</a> · construction details, plan changes, interiors</span><span>Kostka &amp; Kurka</span></div>
       <div><span><a href="https://www.propertydesign.pl/design/185/biurowy_kupiec_poznanski_w_nowej_odslonie_to_projekt_kostka_kurka,22889.html">Kupiec Poznański office renovation</a> · survey, interior design</span><span>Kostka &amp; Kurka</span></div>
       <div><span>Concept design, development and visualisation, 7+ projects in Toruń</span><span>RDV Architekci, 2017–18</span></div>
+      <div><span><a href="#golecin">Golęcin sports and recreation park, Poznań</a> · masterplan renders and graphics, team with W. Stochmal and K. Smutek</span><span>For A. Kurzawski's office</span></div>
       <div><span><a href="#ma">To aim and to find yourself, Porreiras, Portugal</a> · MA diploma: pilgrims' centre and village revitalisation</span><span>University of the Arts Poznań, 2019</span></div>
     </div>
   </div>
@@ -918,6 +928,25 @@ header.hero { position:relative; }
       <div><div class="media contain" style="background:#fff;aspect-ratio:16/10"><img style="width:100%;height:100%;object-fit:contain" src="img/tilab-plan.jpg" alt="Ground-floor plan with accessibility clearances in red, and an exterior render"></div><div class="cap">Ground floor with accessibility clearances, and a render.</div></div>
       <div><div class="media contain" style="background:#fff;aspect-ratio:16/10"><img style="width:100%;height:100%;object-fit:contain" src="img/tilab-sections.jpg" alt="Sections 1-10 and 2-10, a sectional render and the key plan"></div><div class="cap">Sections and a sectional render.</div></div>
       <div><div class="media contain" style="background:#fff;aspect-ratio:16/10"><img style="width:100%;height:100%;object-fit:contain" src="img/tilab-schedule.jpg" alt="Window and door schedule sheet A12 with types, sizes and a daylight and ventilation compliance table"></div><div class="cap">Window and door schedule, with daylight and ventilation checks (sheet A12).</div></div>
+    </div>
+  </div>
+  <div class="golecin" id="golecin" style="margin-top:48px">
+    <div style="display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:end;margin-bottom:24px" class="golecin-head">
+      <div><div class="k" style="font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);margin-bottom:8px">Golęcin sports and recreation park, Poznań</div><p style="margin:0">A masterplan for the Golęcin sports grounds between Lake Rusałka, Sołacki Park and the dendrological garden. It brings an athletics stadium, tennis hall and courts, a training hall, a skate park, open multi-sport fields, a running route and a speedway track together with a spa, a small pool and a sports hotel. A walking avenue, a footbridge and a pedestrian and cycle bridge connect the park, and the Bogdanka stream is opened up again, with a leisure deck along its banks.</p></div>
+      <div class="facts"><div><span class="k">Design</span>Office of A. Kurzawski, Poznań</div><div><span class="k">Team</span>M. Orszt, W. Stochmal, K. Smutek</div><div><span class="k">My part</span>Renders and graphic elements, made for A. Kurzawski</div></div>
+    </div>
+    <div class="media contain xfade" style="background:#fff;margin-bottom:8px"><img src="img/golecin-axo.jpg" alt="Aerial axonometric of the Golęcin park with its stadiums, halls, courts and the opened-up Bogdanka stream" loading="lazy"><img src="img/golecin-axo-legend.jpg" alt="" aria-hidden="true" loading="lazy"></div>
+    <div class="cap" style="margin-bottom:16px">Axonometric, fading to the numbered version with its legend.</div>
+    <div class="golecin-grid" style="margin-bottom:16px">
+      <div><div class="media contain xfade" style="background:#fff"><img src="img/golecin-plan.jpg" alt="Site plan of the park with a numbered legend of 17 functions" loading="lazy"><img src="img/golecin-plan-diagram.jpg" alt="" aria-hidden="true" loading="lazy"></div><div class="cap">Site plan, fading to the functional diagram: zones, car and bus access, cycle routes and public transport.</div></div>
+      <div class="stack">
+        <div><div class="media"><img src="img/golecin-footbridge.jpg" alt="Render of the faceted glass footbridge over the Bogdanka" loading="lazy" style="display:block;width:100%;height:auto"></div><div class="cap">Footbridge over the Bogdanka.</div></div>
+        <div><div class="media"><img src="img/golecin-deck.jpg" alt="Render of the riverside leisure deck with deckchairs and benches" loading="lazy" style="display:block;width:100%;height:auto"></div><div class="cap">Leisure deck along the Bogdanka.</div></div>
+      </div>
+    </div>
+    <div class="pair" style="grid-template-columns:repeat(2,minmax(0,1fr));gap:16px">
+      <div><div class="media"><img src="img/golecin-square.jpg" alt="Render of the start square with wide seating steps beside a white hall" loading="lazy" style="display:block;width:100%;height:auto"></div><div class="cap">The start square.</div></div>
+      <div><div class="media"><img src="img/golecin-fields.jpg" alt="Render of the open sports fields with the skate park and pool hall behind" loading="lazy" style="display:block;width:100%;height:auto"></div><div class="cap">Open fields, looking towards the skate park and the pool.</div></div>
     </div>
   </div>
 </section>
