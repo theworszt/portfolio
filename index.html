@@ -265,6 +265,15 @@ header.hero { position:relative; }
 .list .lt::before { content:''; position:absolute; left:0; right:0; top:50%; bottom:0; background:var(--hl); z-index:-1; }
 .portrait { display:block; width:144px; height:144px; object-fit:cover; margin:0 0 22px; filter:grayscale(1); }
 
+.rplans { width:100vw; margin-left:calc(50% - 50vw); margin-bottom:16px; background:#fff; }
+.rp-stage { position:relative; aspect-ratio:2800/2261; max-height:92vh; margin:0 auto; }
+.rp-stage img { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; opacity:0; transition:opacity .6s ease; }
+.rp-stage img.on { opacity:1; }
+.rp-dots { display:flex; justify-content:center; gap:14px; padding:14px 0 6px; }
+.rp-dots button { width:11px; height:11px; border-radius:50%; border:1px solid var(--ink); background:transparent; padding:0; cursor:pointer; }
+.rp-dots button.on { background:var(--ink); }
+.rp-cap { text-align:center; padding-bottom:14px; }
+html, body { overflow-x:clip; }
 .xfade { position:relative; }
 .xfade img { display:block; width:100%; height:auto; }
 .xfade img + img { position:absolute; inset:0; height:100%; object-fit:contain; opacity:0; animation:xfade 9s ease-in-out infinite; }
@@ -933,6 +942,7 @@ header.hero { position:relative; }
       <div><span><a href="https://www.whitemad.pl/rewitalizacja-wytworni-alkoholu-w-poznaniu-ceglany-budynek-wyglada-jak-nowy/">Manufaktura Stare Miasto, Poznań</a> · construction details, plan changes, interiors</span><span>Kostka &amp; Kurka</span></div>
       <div><span><a href="https://www.propertydesign.pl/design/185/biurowy_kupiec_poznanski_w_nowej_odslonie_to_projekt_kostka_kurka,22889.html">Kupiec Poznański office renovation</a> · survey, interior design</span><span>Kostka &amp; Kurka</span></div>
       <div><span>Concept design, development and visualisation, 7+ projects in Toruń</span><span>RDV Architekci, 2017–18</span></div>
+      <div><span><a href="#rowing">Bydgoszcz Rowing Society boathouse</a> · hangar, training and recovery spaces, with K. Nowakowska and W. Stochmal</span><span>Competition</span></div>
       <div><span><a href="#familijny">Familijny Poznań</a> · family centre with nursery and counselling, with K. Smutek and W. Stochmal</span><span>Competition, 2016</span></div>
       <div><span><a href="#hansgrohe">Growing Happiness</a> · attic bathroom interior for a young family</span><span>Hansgrohe competition, 2020</span></div>
       <div><span><a href="#kolo">Natura WoKOŁO, Warsaw</a> · public toilet pavilion in Łazienki Królewskie park, with K. Smutek and P. Bargiela</span><span>KOŁO competition, 2021</span></div>
@@ -1130,6 +1140,16 @@ header.hero { position:relative; }
     <div style="margin-bottom:16px"><div><div class="media" style="background:#fff;aspect-ratio:2400/765"><img src="img/fam-section.jpg" alt="Section at 1:100 through the staircase and three floors" loading="lazy" style="display:block;width:100%;height:100%;object-fit:contain"></div><div class="cap">Section, 1:100.</div></div></div>
     <div style="margin-bottom:16px"><div><div class="media" style="background:#fff;aspect-ratio:2800/255"><img src="img/fam-elev.jpg" alt="South, east and north elevations at 1:200" loading="lazy" style="display:block;width:100%;height:100%;object-fit:contain"></div><div class="cap">South, east and north elevations, 1:200.</div></div></div>
   </div>
+  <div class="spa" id="rowing" style="margin-top:48px">
+    <div style="margin-bottom:12px"><div class="k" style="font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);margin-bottom:8px">Boathouse of the Bydgoszcz Rowing Society</div></div>
+    <div class="golecin-head" style="display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:start;margin-bottom:32px"><div><div style="break-inside:avoid;margin-bottom:22px"><div class="k" style="font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);margin-bottom:6px">Idea</div><p style="margin:0">A new boathouse for the Bydgoszcz Rowing Society, designed above all for its users, the rowers. The key aim was easy, comfortable handling of the boats and equipment, never limited by tight space, and circulation that keeps everyday movement during training as simple as possible.</p></div><div style="break-inside:avoid;margin-bottom:22px"><div class="k" style="font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);margin-bottom:6px">Layout</div><p style="margin:0">The boat hangar and the heavy weights gym are on the ground floor. The gyms, changing rooms and recovery spaces, with saunas and physiotherapy rooms, share one floor, which shortens the distances athletes walk every day and leaves more time for training. A single staircase links everything and continues to the top floor with the conference hall, offices and guest rooms.</p></div></div><div class="facts spa-facts"><div><span class="k">Team</span>Marta Orszt, Kamila Nowakowska, Weronika Stochmal</div><div><span class="k">Type</span>Architecture competition entry</div><div><span class="k">Programme</span>Boat hangar, gyms, changing rooms, saunas and physiotherapy, conference hall, offices, guest rooms</div><div><span class="k">Scope</span>Concept, floor plans, massing model</div></div></div>
+    <div style="margin-bottom:16px"><div><div class="media" style="background:#fff;aspect-ratio:2400/1449"><img src="img/row-axo.jpg" alt="Massing model of the boathouse: a long hangar block by the water and a stacked block with the gyms and offices" loading="lazy" style="display:block;width:100%;height:100%;object-fit:contain"></div><div class="cap">Massing model on the site.</div></div></div>
+    <div class="rplans" id="rowPlans">
+      <div class="rp-stage"><img src="img/row-plan-0.jpg" alt="Ground floor: boat hangar and heavy weights gym" loading="lazy" class="on"><img src="img/row-plan-1.jpg" alt="First floor: changing rooms, gyms, saunas and physiotherapy" loading="lazy" class=""><img src="img/row-plan-2.jpg" alt="Second floor: conference hall, offices and guest rooms" loading="lazy" class=""></div>
+      <div class="rp-dots"><button type="button" aria-label="Ground floor: boat hangar and heavy weights gym" class="on" data-i="0"></button><button type="button" aria-label="First floor: changing rooms, gyms, saunas and physiotherapy" class="" data-i="1"></button><button type="button" aria-label="Second floor: conference hall, offices and guest rooms" class="" data-i="2"></button></div>
+      <div class="cap rp-cap">Ground floor: boat hangar and heavy weights gym</div>
+    </div>
+  </div>
 </section>
 
 
@@ -1325,5 +1345,8 @@ function size(){var h=t.offsetHeight;w.style.height=(h+ov())+'px';upd()}
 function upd(){var r=w.getBoundingClientRect(),st=innerHeight/2-t.offsetHeight/2,p=Math.min(Math.max((st-r.top)/ov(),0),1);if(!ov())p=0;t.style.transform='translateX('+(-p*ov())+'px)'}
 addEventListener('scroll',upd,{passive:true});addEventListener('resize',size);addEventListener('load',size);t.querySelectorAll('img').forEach(function(i){i.addEventListener('load',size)});size();})();
 </script>
+<script>(function(){var w=document.getElementById('rowPlans');if(!w)return;var im=w.querySelectorAll('.rp-stage img'),b=w.querySelectorAll('.rp-dots button'),c=w.querySelector('.rp-cap');
+w.querySelector('.rp-stage').style.width='min(100%, calc(92vh * 2800 / 2261))';
+b.forEach(function(x){x.addEventListener('click',function(){var i=+x.dataset.i;im.forEach(function(e,j){e.classList.toggle('on',j===i)});b.forEach(function(e,j){e.classList.toggle('on',j===i)});c.textContent=x.getAttribute('aria-label');});});})();</script>
 </body>
 </html>
