@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marta Orszt, protected page</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap">
+<style>
+* { box-sizing:border-box; }
+body { margin:0; min-height:100vh; display:grid; place-items:center; padding:24px; background:#f6f6f5; color:#1a1a1a; font:300 17px/1.6 Inter,system-ui,sans-serif; }
+form { width:min(400px,100%); }
+i { display:inline-block; width:10px; height:10px; border-radius:50%; background:#f2d531; margin-right:9px; }
+h1 { font-weight:300; font-size:32px; line-height:1.2; margin:20px 0 24px; }
+label { display:block; margin-bottom:6px; font-size:15px; }
+div { display:flex; }
+input { flex:1; min-width:0; height:48px; padding:0 14px; border:1px solid #1a1a1a; border-radius:0; background:#fff; font:400 16px Inter,sans-serif; color:inherit; }
+button { height:48px; padding:0 22px; border:1px solid #1a1a1a; border-left:0; background:#f2d531; font:500 16px Inter,sans-serif; color:inherit; cursor:pointer; }
+input:focus-visible, button:focus-visible { outline:3px solid #1a1a1a; outline-offset:2px; }
+p { min-height:27px; margin:12px 0 0; font-size:15px; font-weight:400; }
+</style>
+</head>
+<body>
+<form id="f">
+  <span><i></i>Marta Orszt</span>
+  <h1>This page is for a client</h1>
+  <label for="p">Password</label>
+  <div><input id="p" type="password" autocomplete="current-password" autocapitalize="none" autofocus required><button>Open</button></div>
+  <p id="m" role="status"></p>
+</form>
+<script>
+(()=>{
+// The page is stored encrypted (AES-GCM). The password never leaves the browser.
+const say=t=>{document.getElementById('m').textContent=t;};
+const file=fetch('page.enc').then(r=>{if(!r.ok)throw 0;return r.arrayBuffer();});
+file.catch(()=>{});
+async function open_(pw){
+  let b; try{b=await file;}catch(e){say('The page didn’t load. Please refresh and try again.');return;}
+  const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
+  const key=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:b.slice(0,16),iterations:600000},base,{name:'AES-GCM',length:256},false,['decrypt']);
+  let d; try{d=await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(16,28)},key,b.slice(28));}
+  catch(e){try{sessionStorage.removeItem('pw');}catch(x){} say('That password isn’t right. Please try again.');return;}
+  const {html,files}=JSON.parse(new TextDecoder().decode(d));
+  const url={}; for(const n in files){const [t,s]=files[n];url[n]=URL.createObjectURL(new Blob([Uint8Array.from(atob(s),c=>c.charCodeAt(0))],{type:t}));}
+  try{sessionStorage.setItem('pw',pw);}catch(x){}
+  document.open();document.write(html.replace(/img\/[\w.-]+/g,n=>url[n]||n));document.close();
+}
+document.getElementById('f').onsubmit=e=>{e.preventDefault();say('Opening…');open_(document.getElementById('p').value.trim());};
+let saved; try{saved=sessionStorage.getItem('pw');}catch(x){}
+if(saved){say('Opening…');open_(saved);}
+})();
+</script>
+</body>
+</html>
