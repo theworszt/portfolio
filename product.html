@@ -308,6 +308,7 @@ header.hero { position:relative; }
 .list .lt::before { content:''; position:absolute; left:0; right:0; top:50%; bottom:0; background:var(--hl); z-index:-1; }
 .portrait { display:block; width:144px; height:144px; object-fit:cover; margin:0 0 22px; filter:grayscale(1); }
 @media (max-width:700px){.totoro-top{grid-template-columns:1fr !important}}
+.mjuk-anim{position:relative}.mjuk-anim img{position:absolute;inset:0}.mjuk-anim .mj-bed{animation:mjfold 6s ease-in-out infinite}@keyframes mjfold{0%,38%{opacity:0}50%,88%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.mjuk-anim .mj-bed{animation:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -604,7 +605,7 @@ header.hero { position:relative; }
   </div>
   <div class="pair">
     <div><div class="media"><img src="img/mello.jpg" alt="MELLO sofa bed in an interior with figures for scale" loading="lazy"></div></div>
-    <div><div class="media"><img src="img/mjuk.jpg" alt="MJUK sofa bed in a grey living room" loading="lazy"></div></div>
+    <div><div class="media mjuk-anim"><img src="img/mjuk-sofa.jpg" alt="MJUK as a sofa" loading="lazy"><img class="mj-bed" src="img/mjuk-bed.jpg" alt="MJUK unfolded into a bed" loading="lazy"></div></div>
   </div>
   <div class="hero-img media" style="margin-top:24px;margin-bottom:8px;aspect-ratio:1181/832"><img src="img/noti-sofa-bed.jpg" alt="Purple MJUK sofa bed shown as a sofa and unfolded into a bed, with its faceted side pouches" loading="lazy"></div>
   <div class="cap">MJUK as a sofa and unfolded into a bed.</div>
