@@ -438,6 +438,7 @@ html, body { overflow-x:clip; }
 .wsw.float{position:fixed;left:50%;bottom:20px;transform:translate(-50%,160%);z-index:60;flex-wrap:nowrap;gap:28px;background:#fff;padding:10px 26px;border-radius:6px;box-shadow:0 8px 30px rgba(0,0,0,.16);transition:transform .35s}
 .wsw.float.show{transform:translate(-50%,0)}.wsw.float button{font-size:13px;letter-spacing:.18em;white-space:nowrap;min-height:40px}
 .world[hidden]{display:none}
+.pwnote{margin:-6px 0 22px;font-size:14px;color:var(--mute)}.pwnote a{color:var(--ink);text-decoration:none;background:linear-gradient(transparent 60%,var(--hl) 60%)}
 @media(max-width:560px){.wsw.float{gap:16px;padding:8px 14px}.wsw.float button{font-size:11px;letter-spacing:.12em}}
 @media(prefers-reduced-motion:reduce){.wsw button:before,.wsw.float{transition:none!important}}
 </style>
@@ -465,6 +466,7 @@ html, body { overflow-x:clip; }
 <div class="world" id="w-comp">
 <section id="work">
   <h2>Index</h2>
+  <p class="pwnote">Some projects have hidden parts. <a href="#contact">Ask me for a password</a> to access them.</p>
   <div class="filters" role="tablist" aria-label="Filter projects by category">
     <button class="on" data-cat="0">All</button>
     <button data-cat="1"><span>01</span>Configurators &amp; generators</button>
