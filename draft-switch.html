@@ -426,16 +426,22 @@ html, body { overflow-x:clip; }
 <meta property="og:image:alt" content="Stone dome of the National Palace of Mafra split into individual voussoirs, from a parametric model">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-.wsw-wrap{display:flex;justify-content:flex-start;margin:8px 0 56px}
-.wsw{display:inline-grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border:1px solid var(--ink);border-radius:99px;background:#fff}
-.wsw button{border:0;background:none;border-radius:99px;padding:14px 26px;min-height:48px;font:inherit;font-size:15px;color:var(--ink);cursor:pointer;transition:background .2s,color .2s}
-.wsw button:hover{background:#eee}.wsw button.on{background:var(--ink);color:#fff}
-.wsw.float{position:fixed;left:50%;bottom:20px;transform:translate(-50%,160%);z-index:60;border-color:#fff;box-shadow:0 8px 30px rgba(0,0,0,.18);transition:transform .35s}
-.wsw.float.show{transform:translate(-50%,0)}.wsw.float button{padding:11px 20px;min-height:44px;font-size:14px}
+.wsw-wrap{border-top:.5px solid var(--line);padding:56px 0 8px}
+#w-comp>section:first-child,#w-arch>section:first-child{border-top:0;padding-top:32px}
+.wsw{display:flex;flex-wrap:wrap;gap:12px clamp(28px,5vw,72px)}
+.wsw button{position:relative;border:0;background:none;padding:6px 4px;font:inherit;font-size:clamp(16px,1.9vw,23px);font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:#8a8a8a;cursor:pointer;z-index:0;transition:color .25s}
+.wsw button:hover{color:var(--ink)}
+.wsw button.on{color:var(--ink)}
+.wsw button:before{content:"";position:absolute;z-index:-1;left:-.25em;right:-.1em;top:38%;bottom:4%;background:var(--hl);border-radius:4px 10px 6px 12px/10px 4px 12px 5px;transform:rotate(-1.2deg);clip-path:inset(0 100% 0 0);transition:clip-path .15s}
+.wsw button.on:before{clip-path:inset(0 0 0 0);transition:clip-path .55s cubic-bezier(.6,.05,.3,1)}
+.wsw button:nth-child(2):before{transform:rotate(.8deg)}
+.wsw.float{position:fixed;left:50%;bottom:20px;transform:translate(-50%,160%);z-index:60;flex-wrap:nowrap;gap:28px;background:#fff;padding:10px 26px;border-radius:6px;box-shadow:0 8px 30px rgba(0,0,0,.16);transition:transform .35s}
+.wsw.float.show{transform:translate(-50%,0)}.wsw.float button{font-size:13px;letter-spacing:.18em;white-space:nowrap;min-height:40px}
 .world[hidden]{display:none}
-@media(max-width:560px){.wsw button{padding:12px 14px;font-size:14px}.wsw.float button{padding:10px 12px;font-size:13px}}
-@media(prefers-reduced-motion:reduce){.wsw.float{transition:none}}
+@media(max-width:560px){.wsw.float{gap:16px;padding:8px 14px}.wsw.float button{font-size:11px;letter-spacing:.12em}}
+@media(prefers-reduced-motion:reduce){.wsw button:before,.wsw.float{transition:none!important}}
 </style>
+
 </head>
 <body>
 
