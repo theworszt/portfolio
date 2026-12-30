@@ -1256,7 +1256,7 @@ html, body { overflow-x:clip; }
     </div>
     <div class="arado-col">
       <div class="arado-row" style="display:flex;gap:12px;margin-bottom:12px"><div style="flex:2.7364 1 0;aspect-ratio:1505/550;overflow:hidden"><img class="zoomable" src="img/szafka-variants.jpg" alt="Two versions of the sideboard from the same model: one with textured fronts in a fanned straw-like pattern, one with plain walnut doors" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover"></div></div>
-      <div class="arado-row" style="display:flex;gap:12px;margin-bottom:12px"><div style="flex:1.7767 1 0;aspect-ratio:1528/860;overflow:hidden"><img class="zoomable" src="img/szafka-open.jpg" alt="Walnut version with sliding doors pushed aside, showing the open middle shelves" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover"></div></div>
+      <div class="arado-row" style="display:flex;gap:12px;margin-bottom:12px"><div style="flex:1.7767 1 0;aspect-ratio:1528/860;overflow:hidden"><div class="flip" data-ms="700" style="position:relative;width:100%;height:100%"><img src="img/szafka-anim-01.jpg" alt="Walnut version with sliding doors, frames of the doors sliding open" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover"><img src="img/szafka-anim-02.jpg" alt="" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;visibility:hidden"></div></div></div>
       <div class="arado-row" style="display:flex;gap:12px;margin-bottom:12px"><div style="flex:1.7778 1 0;aspect-ratio:2000/1125;overflow:hidden"><img class="zoomable" src="img/szafka-detail.jpg" alt="Close-up of the walnut doors, the plinth and the round legs" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover"></div><div style="flex:1.5375 1 0;aspect-ratio:3524/2292;overflow:hidden;background:#fff"><img class="zoomable" src="img/szafka-drawing.jpg" alt="Technical drawing of the sideboard: sections, top, front and side views with dimensions in centimetres" loading="lazy" style="display:block;width:100%;height:100%;object-fit:contain"></div></div>
     </div>
   </div>
@@ -1600,5 +1600,14 @@ set(saved==='arch'?'arch':'comp');fromHash();
 })();</script>
 <script>(function(){[].forEach.call(document.querySelectorAll('#w-arch .golecin-head>div:first-child'),function(c){var t=c.textContent.replace(/\s+/g,' ').trim();if(t.length<320)return;var b=document.createElement('button');b.type='button';b.className='fold-btn';b.textContent='… more';b.setAttribute('aria-expanded','false');c.appendChild(b);c.classList.add('fold');b.addEventListener('click',function(){var o=c.classList.toggle('fold');b.textContent=o?'… more':'Less';b.setAttribute('aria-expanded',String(!o));if(o)c.closest('.golecin-head').scrollIntoView({block:'nearest',behavior:'smooth'});});});})();</script>
 <script>(function(){var el=document.getElementById('sbConf');if(!el)return;var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();import('./js/sideboard.js');}},{rootMargin:'600px'});io.observe(el);})();</script>
+<script>
+/* flipbook: show frames one after another, like an animation */
+document.querySelectorAll('.flip').forEach(function(f){
+  var im=[].slice.call(f.querySelectorAll('img')),i=0,ms=+f.dataset.ms||700,t=null;
+  im.forEach(function(x){x.loading='eager'});
+  function step(){im[i].style.visibility='hidden';i=(i+1)%im.length;im[i].style.visibility='visible'}
+  new IntersectionObserver(function(e){if(e[0].isIntersecting){if(!t)t=setInterval(step,ms)}else{clearInterval(t);t=null}}).observe(f);
+});
+</script>
 </body>
 </html>
