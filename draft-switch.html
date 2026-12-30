@@ -444,6 +444,7 @@ html, body { overflow-x:clip; }
 @media(prefers-reduced-motion:reduce){.wsw button:before,.wsw.float{transition:none!important}.wsw.float button:before{top:calc(38% - 6px);bottom:calc(4% + 6px)}}
 </style>
 
+<style>img{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}</style>
 </head>
 <body>
 
@@ -1608,6 +1609,11 @@ document.querySelectorAll('.flip').forEach(function(f){
   function step(){im[i].style.visibility='hidden';i=(i+1)%im.length;im[i].style.visibility='visible'}
   new IntersectionObserver(function(e){if(e[0].isIntersecting){if(!t)t=setInterval(step,ms)}else{clearInterval(t);t=null}}).observe(f);
 });
+</script>
+<script>
+/* make saving images harder: no right-click menu, no drag-out on pictures */
+document.addEventListener('contextmenu',function(e){if(e.target.closest('img,canvas,.media,.flip,.arado-col'))e.preventDefault()});
+document.addEventListener('dragstart',function(e){if(e.target.tagName==='IMG')e.preventDefault()});
 </script>
 </body>
 </html>
